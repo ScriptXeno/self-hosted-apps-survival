@@ -1,0 +1,1179 @@
+name,state,still_listed,repo,last_commit,stars,category,platforms
+0bin,no commit for a year,0,Tygs/0bin,2025-08-19,1400,Pastebins,Python
+2FAuth,active,1,Bubka/2FAuth,2026-12-22,4475,Miscellaneous,PHP
+411,archived,0,etsy/411,2019-06-07,964,Miscellaneous,PHP
+A Dark Room,no commit for a year,1,doublespeakgames/adarkroom,2025-05-23,8465,Games,HTML5
+Abilian SBE,active,0,abilian/abilian-sbe,2026-11-20,3,Communication - Social Networks and Forums,Python
+Accelerated Text,no commit for a year,0,accelerated-text/accelerated-text,2022-12-29,805,Automation,Java
+Accent,active,1,mirego/accent,2026-10-16,1497,Software Development - Localization,Elixir
+Access to Memory (AtoM),active,0,artefactual/atom,2026-10-26,312,Archiving and Digital Preservation (DP),PHP
+ACP Admin,active,1,csa-admin-org/csa-admin,2026-12-22,83,Community-Supported Agriculture (CSA),Ruby
+Actionsflow,no commit for a year,0,actionsflow/actionsflow,2025-10-21,3374,Automation,Docker;Nodejs
+ActiveWorkflow,no commit for a year,0,automaticmode/active_workflow,2023-04-03,863,Automation,Ruby
+admidio,active,1,Admidio/admidio,2026-12-21,492,Human Resources Management (HRM),PHP
+Afterlogic WebMail Lite,no commit for a year,0,afterlogic/webmail-lite,2019-11-08,456,Communication - Email - Webmail Clients,PHP
+AgenDAV,active,0,agendav/agendav,2026-12-21,845,Calendar & Contacts - CalDAV or CardDAV Web-based Clients,PHP
+Aimeos,not on GitHub,1,,,,E-commerce,PHP
+Airsonic Advanced,no commit for a year,0,airsonic-advanced/airsonic-advanced,2024-04-24,1405,Media Streaming - Audio Streaming,Java
+Akaunting,active,1,akaunting/akaunting,2026-12-18,10405,"Money, Budgeting & Management",PHP
+AlertHub,archived,0,Ardakilic/alerthub,2025-09-19,218,Miscellaneous,Nodejs
+Alf.io,active,1,alfio-event/alf.io,2026-12-15,1640,Booking and Scheduling,Java
+Alfresco Community Edition,not on GitHub,1,,,,Content Management Systems (CMS),Java
+Alltube,archived,0,Rudloff/alltube,2023-04-22,2948,Automation,PHP
+Ambar,archived,0,RD17/ambar,2021-08-26,1941,Search Engines,Nodejs;Python
+AmIUnique,no commit for a year,0,DIVERSIFY-project/amiunique,2019-02-21,730,Automation,Java
+Ampache,active,1,ampache/ampache,2026-12-23,3853,Media Streaming - Audio Streaming,PHP
+Anahita,not on GitHub,0,,,,Communication - Social Networks and Forums,PHP
+Anchr,active,1,muety/anchr,2026-12-15,411,Miscellaneous,Nodejs
+AnonAddy,active,1,anonaddy/anonaddy,2026-12-20,4986,Communication - Email - Complete Solutions,PHP
+Ansible-NAS,no commit for a year,0,davestephens/ansible-nas,2025-05-13,3818,Self-hosting Solutions,YAML;Docker
+Antville,active,1,antville/antville,2026-12-15,90,Blogging Platforms,Javascript
+Apaxy,no commit for a year,1,oupala/apaxy,2024-10-09,1923,File Transfer - Web-based File Managers,HTML
+Apostrophe,active,1,apostrophecms/apostrophe,2026-12-16,4684,Content Management Systems (CMS),Nodejs
+Appsmith,active,1,appsmithorg/appsmith,2026-12-23,41394,Software Development - IDE & Tools,Java;Docker
+Appwrite,active,1,appwrite/appwrite,2026-12-23,59166,Software Development - FaaS & Serverless,PHP
+ArchiveBox,active,1,ArchiveBox/ArchiveBox,2026-12-23,29245,Archiving and Digital Preservation (DP),Python
+Archivematica,active,0,artefactual/archivematica,2026-12-07,536,Archiving and Digital Preservation (DP),Python
+ArchivesSpace,active,1,archivesspace/archivesspace,2026-12-22,453,Archiving and Digital Preservation (DP),Ruby
+asciiflow,active,0,lewish/asciiflow,2026-07-13,6075,Miscellaneous,Nodejs
+asciinema,active,1,asciinema/asciinema-server,2026-12-06,2512,Gateways and Terminal Sharing,Elixir;Docker
+AsmBB,not on GitHub,1,,,,Communication - Social Networks and Forums,Assembly
+ass,archived,0,tycrek/ass,2025-11-08,669,File Transfer - Single-click & Drag-n-drop Upload,Nodejs
+Asterisk,not on GitHub,1,,,,Communication - SIP,C
+ASTPP,active,0,inextrix/ASTPP,2026-11-06,183,Communication - SIP,PHP
+Atheos,active,1,Atheos/Atheos,2026-07-20,680,Software Development - IDE & Tools,PHP
+Attendize,no commit for a year,0,Attendize/Attendize,2023-01-26,4279,E-commerce,PHP
+Audioserve,active,1,izderadicka/audioserve,2026-12-21,872,Media Streaming - Audio Streaming,Rust
+AzuraCast,active,1,AzuraCast/AzuraCast,2026-12-23,4155,Media Streaming - Audio Streaming,PHP
+b2evolution CMS,no commit for a year,0,b2evolution/b2evolution,2022-09-09,180,Content Management Systems (CMS),PHP
+Babelfish,active,0,bblfsh/bblfshd,2026-02-21,368,Software Development - IDE & Tools,Go
+Baby Buddy,active,1,babybuddy/babybuddy,2026-12-17,2981,Personal Dashboards,Python
+Backdrop CMS,active,1,backdrop/backdrop,2026-12-10,1053,Content Management Systems (CMS),PHP
+Bagisto,active,1,bagisto/bagisto,2026-12-22,28603,E-commerce,PHP
+Baserow,not on GitHub,1,,,,Automation,Python;Nodejs
+Baïkal,active,1,sabre-io/Baikal,2026-12-07,3413,Calendar & Contacts - CalDAV or CardDAV Servers,PHP
+bbPress,not on GitHub,0,,,,Communication - Social Networks and Forums,PHP
+Beehive,no commit for a year,0,muesli/beehive,2021-12-13,6478,Automation,Go
+Beets,active,1,beetbox/beets,2026-12-20,16099,Media Streaming - Audio Streaming,Python
+bepasty,active,0,bepasty/bepasty-server,2026-12-20,224,Pastebins,Python
+betanin,active,0,sentriz/betanin,2026-12-01,474,Automation,Python
+Bibliogram,not on GitHub,0,,,,Communication - Social Networks and Forums,Nodejs
+BicBucStriim,moved,0,rvolz/BicBucStriim,2023-07-27,415,Document Management - E-books,PHP
+BigBlueButton,active,1,bigbluebutton/bigbluebutton,2026-12-19,9308,Conference Management,Java
+BigTree CMS,active,0,bigtreecms/BigTree-CMS,2026-12-14,223,Content Management Systems (CMS),PHP
+bin,no commit for a year,0,w4/bin,2025-05-25,713,Pastebins,Rust
+Bitsii Bridge,not on GitHub,0,,,,Self-hosting Solutions,Java;Other
+bittorrent-tracker,active,1,webtorrent/bittorrent-tracker,2026-11-20,1939,File Transfer - Peer-to-peer Filesharing,Nodejs
+Bitwarden,active,1,bitwarden/server,2026-12-22,20900,Password Managers,C#
+Black Candy,active,1,blackcandy-org/blackcandy,2026-11-19,4446,Media Streaming - Audio Streaming,Ruby
+Blink,archived,0,JaneJeon/blink,2023-08-31,287,URL Shorteners,Nodejs
+Bloben,deleted or private,0,nibdo/bloben-app,,,Calendar & Contacts - CalDAV or CardDAV Web-based Clients,Docker
+blocky,active,1,0xERR0R/blocky,2026-12-22,7350,DNS,Go
+Blog,active,0,m1k1o/blog,2026-11-25,308,Blogging Platforms,PHP
+Blogotext,no commit for a year,0,BlogoText/blogotext,2019-10-22,138,Blogging Platforms,PHP
+Bludit,active,1,bludit/bludit,2026-12-21,1482,Blogging Platforms,PHP
+Bluecherry,active,1,bluecherrydvr/bluecherry-apps,2026-11-05,279,Media Streaming - Video Streaming,PHP
+BlueMind,not on GitHub,0,,,,Groupware,Java
+BluetoothCommunicatorExample,no commit for a year,0,niedev/BluetoothCommunicatorExample,2022-10-11,70,Communication - Custom Communication Systems,Java
+Bolt CMS,moved,1,bolt/bolt,2023-02-22,4129,Content Management Systems (CMS),PHP
+Bonobo Git Server,no commit for a year,0,jakubgarfield/Bonobo-Git-Server,2021-03-05,1838,Software Development - Project Management,C#
+Boodle,deleted or private,0,manuel-uberti/boodle,,,"Money, Budgeting & Management",Java
+BookStack,active,1,BookStackApp/BookStack,2026-12-16,19183,Wikis,PHP
+Bootcamp,no commit for a year,0,vitorfs/bootcamp,2020-04-15,2299,Communication - Social Networks and Forums,Python
+BTCPay Server,not on GitHub,1,,,,"Money, Budgeting & Management",C#
+Buddycloud,not on GitHub,0,,,,Communication - Social Networks and Forums,Java
+BuddyPress,active,1,buddypress/buddypress,2026-11-28,258,Communication - Social Networks and Forums,PHP
+Budget App,no commit for a year,0,paukiatwee/budgetapp,2020-04-15,319,"Money, Budgeting & Management",Java
+budgetzero,no commit for a year,0,budgetzero/budgetzero,2022-08-12,657,"Money, Budgeting & Management",Nodejs
+Budibase,active,1,Budibase/budibase,2026-12-22,28485,Software Development - IDE & Tools,Nodejs
+Bugzilla,not on GitHub,1,,,,Ticketing,Perl
+BulletNotes,not on GitHub,0,,,,Note-taking & Editors,Nodejs
+Bumpy Booby,no commit for a year,0,piero-la-lune/Bumpy-Booby,2016-09-19,28,Ticketing,PHP
+Cactus Comments,not on GitHub,0,,,,Communication - Social Networks and Forums,Python
+Cadmus,deleted or private,0,ldemafelix/cadmus,,,Blogging Platforms,PHP
+Cagette,deleted or private,0,CagetteNet/cagette,,,Community-Supported Agriculture (CSA),Haxe
+Cal.com,active,1,calcom/cal.diy,2026-11-13,51048,Booking and Scheduling,Nodejs
+Calagator,active,0,calagator/calagator,2026-02-22,446,Polls and Events,Ruby
+Calibre Web,active,1,janeczku/calibre-web,2026-12-13,18736,Document Management - E-books,Python
+Calibre,not on GitHub,1,,,,Document Management - E-books,Python
+calypso,not on GitHub,0,,,,Calendar & Contacts - CalDAV or CardDAV Servers,Python
+Candy,archived,0,candy-chat/candy,2020-09-21,1314,Communication - XMPP - Web Clients,Javascript
+Canvas LMS,active,1,instructure/canvas-lms,2026-04-30,6950,Learning and Courses,Ruby
+Canvas,active,0,austintoddj/canvas,2026-12-21,3360,Blogging Platforms,PHP
+CapRover,active,0,caprover/caprover,2026-12-21,15219,Miscellaneous,Docker;Nodejs
+cartulary,no commit for a year,0,daveajones/cartulary,2020-05-14,174,Communication - Social Networks and Forums,PHP
+Castopod,not on GitHub,0,,,,Blogging Platforms,PHP
+Centrifugo,active,1,centrifugal/centrifugo,2026-12-22,11134,Communication - Custom Communication Systems,Go
+Chamilo LMS,active,1,chamilo/chamilo-lms,2026-12-23,1062,Learning and Courses,PHP
+changedetection.io,active,1,dgtlmoon/changedetection.io,2026-12-22,36598,Miscellaneous,Python;Docker
+Chaskiq,active,0,chaskiq/chaskiq,2026-06-30,3588,Communication - Custom Communication Systems,Ruby
+chasquid,not on GitHub,1,,,,Communication - Email - Mail Transfer Agents,Go
+Chatwoot,active,1,chatwoot/chatwoot,2026-12-18,41827,Communication - Custom Communication Systems,Ruby
+Cherry,no commit for a year,0,rafael-santiago/cherry,2016-12-14,299,Communication - Custom Communication Systems,Go
+Chevereto Free,moved,0,rodber/chevereto-free,2026-11-01,2766,Photo and Video Galleries,PHP
+Chibisafe,active,1,chibisafe/chibisafe,2026-12-18,2832,File Transfer - Single-click & Drag-n-drop Upload,Nodejs
+ChiefOnboarding,active,1,chiefonboarding/ChiefOnboarding,2026-12-15,946,Automation,Python
+Chyrp Lite,active,1,xenocrat/chyrp-lite,2026-12-22,501,Blogging Platforms,PHP
+Citadel,not on GitHub,1,,,,Groupware,C
+CKAN,active,1,ckan/ckan,2026-12-22,5179,Archiving and Digital Preservation (DP),Python
+ClearFlask,active,1,clearflask/clearflask,2026-12-15,453,Polls and Events,Docker
+Clerk,no commit for a year,0,AppMini/Clerk,2019-03-26,31,Polls and Events,PHP
+cloud-torrent,active,0,jpillora/cloud-torrent,2026-11-14,6248,File Transfer - Peer-to-peer Filesharing,Go
+CloudBeaver,active,1,dbeaver/cloudbeaver,2026-12-22,5278,Miscellaneous,Nodejs
+Cloudbox,archived,0,Cloudbox/Cloudbox,2023-03-15,2368,Self-hosting Solutions,Shell;Ansible
+CMS Made Simple,not on GitHub,1,,,,Content Management Systems (CMS),PHP
+Cockpit,moved,1,agentejo/cockpit,2022-07-28,5390,Content Management Systems (CMS),PHP
+Code-Server,active,1,coder/code-server,2026-12-19,80136,Software Development - IDE & Tools,Nodejs;Docker
+Collabora Online Development Edition,not on GitHub,1,,,,Office Suites,C++
+Collective Access - Providence,active,1,collectiveaccess/providence,2026-12-22,391,Archiving and Digital Preservation (DP),PHP
+CommaFeed,active,1,Athou/commafeed,2026-12-22,3661,Feed Readers,Java
+Commento,not on GitHub,0,,,,Communication - Social Networks and Forums,Go
+Compactd,no commit for a year,0,compactd/compactd,2018-05-25,88,Media Streaming - Audio Streaming,Nodejs
+Concrete 5 CMS,active,1,concretecms/concretecms,2026-12-23,854,Content Management Systems (CMS),PHP
+Conduit,not on GitHub,1,,,,Communication - Custom Communication Systems,Rust
+Conference Organizing Distribution (COD),not on GitHub,0,,,,Conference Management,PHP
+Contao,active,1,contao/contao,2026-12-22,452,Content Management Systems (CMS),PHP
+Converse.js,active,1,conversejs/converse.js,2026-12-22,3312,Communication - XMPP - Web Clients,Javascript
+Convos,active,0,convos-chat/convos,2026-11-21,1198,Communication - IRC,Perl
+Coppermine,active,0,coppermine-gallery/cpg1.6.x,2026-11-15,72,Photo and Video Galleries,PHP
+COPS,no commit for a year,0,seblucas/cops,2024-02-17,1489,Document Management - E-books,PHP
+Coquelicot,not on GitHub,0,,,,File Transfer - Single-click & Drag-n-drop Upload,Ruby
+Coral,active,1,coralproject/talk,2026-12-18,2012,Communication - Social Networks and Forums,Nodejs
+CoreDNS,active,0,coredns/coredns,2026-12-23,14531,DNS,Go
+CoreShop,active,1,coreshop/CoreShop,2026-12-07,291,E-commerce,PHP
+Corteza,active,1,cortezaproject/corteza,2026-12-14,2206,Groupware,Go
+CouchCMS,active,1,CouchCMS/CouchCMS,2026-04-26,381,Content Management Systems (CMS),PHP
+CouchPotato,archived,0,CouchPotato/CouchPotatoServer,2020-02-04,3859,Automation,Python
+Courier MTA,not on GitHub,1,,,,Communication - Email - Mail Transfer Agents,C
+Cowyo,active,0,schollz/cowyo,2026-08-12,984,Wikis,Go
+Cozy Cloud,not on GitHub,1,,,,Groupware,Nodejs
+Crater,no commit for a year,0,crater-invoice-inc/crater,2023-02-19,8365,"Money, Budgeting & Management",PHP
+Croodle,active,0,jelhan/croodle,2026-08-29,214,Polls and Events,Javascript
+cryptonote,no commit for a year,0,alainmeier/cryptonote,2020-05-26,178,Pastebins,Ruby
+CryptPad,active,1,cryptpad/cryptpad,2026-12-17,8150,Office Suites,Nodejs
+cState,active,0,cstate/cstate,2026-12-12,2909,Status / Uptime pages,Go
+CUPS,moved,1,apple/cups,2023-10-27,2165,Miscellaneous,C
+CyberChef,active,1,gchq/CyberChef,2026-12-19,36835,Miscellaneous,Javascript
+Cypht,active,1,cypht-org/cypht,2026-12-21,1850,Communication - Email - Webmail Clients,PHP
+Cyrus IMAP,not on GitHub,1,,,,Communication - Email - Mail Delivery Agents,C
+CyTube,active,1,calzoneman/sync,2026-10-02,1597,Media Streaming - Video Streaming,Nodejs
+Dada Mail,no commit for a year,0,justingit/dada-mail,2023-11-06,182,Communication - Email - Mailing Lists and Newsletters,Perl
+DailyNotes,active,0,djedi/DailyNotes,2026-12-02,709,Note-taking & Editors,Python
+DailyTxT,active,1,PhiTux/DailyTxT,2026-12-15,524,Miscellaneous,Python
+Damselfly,not on GitHub,1,,,,Photo and Video Galleries,C#;.NET
+Dante Stories,no commit for a year,0,michelson/dante-stories,2019-10-27,385,Blogging Platforms,Ruby
+Darkwire.io,no commit for a year,0,darkwire/darkwire.io,2024-01-14,949,Communication - Custom Communication Systems,Nodejs
+Dashboard,archived,0,phntxx/dashboard,2025-01-26,939,Personal Dashboards,Nodejs;Docker
+DashMachine,no commit for a year,0,rmountjoy92/DashMachine,2020-09-22,1261,Personal Dashboards,Python
+Dashy,active,1,lissy93/dashy,2026-12-22,27272,Personal Dashboards,Nodejs;Docker
+Dat Project,not on GitHub,0,,,,File Transfer - Peer-to-peer Filesharing,Nodejs
+Databunker,active,1,securitybunker/databunker,2026-12-17,1502,Miscellaneous,Go
+DAViCal,not on GitHub,1,,,,Calendar & Contacts - CalDAV or CardDAV Servers,PHP
+Davis,active,1,tchapi/davis,2026-12-12,781,Calendar & Contacts - CalDAV or CardDAV Servers,PHP
+DebOps,active,1,debops/debops,2026-12-21,1432,Communication - Email - Complete Solutions,YAML;Ansible;Python
+DecSync CC,no commit for a year,0,39aldo39/DecSyncCC,2022-04-17,290,Calendar & Contacts - CalDAV or CardDAV Servers,Kotlin
+DeepfakeHTTP,no commit for a year,0,xnbox/DeepfakeHTTP,2022-08-05,523,Software Development - UX Testing,Java
+DeviceHive,no commit for a year,0,devicehive/devicehive-java-server,2024-02-16,393,Internet of Things (IoT),Java
+diaspora*,active,1,diaspora/diaspora,2026-11-18,13648,Communication - Social Networks and Forums,Ruby
+DietPi,active,1,MichaIng/DietPi,2026-12-22,6516,Self-hosting Solutions,Shell
+Digital-Currency,archived,0,florianjs/Digital-Currency,2021-03-31,102,Miscellaneous,Nodejs
+dillinger,active,0,joemccann/dillinger,2026-12-16,8296,Note-taking & Editors,Nodejs
+Dim,no commit for a year,0,Dusk-Labs/dim,2025-09-21,4120,Media Streaming - Multimedia Streaming,Rust
+DirectoryLister,active,1,DirectoryLister/DirectoryLister,2026-12-17,2557,File Transfer - Web-based File Managers,PHP
+Directus,active,1,directus/directus,2026-12-22,39240,Content Management Systems (CMS),Nodejs
+Discourse,active,1,discourse/discourse,2026-12-23,48218,Communication - Social Networks and Forums,Ruby
+Dispatch,no commit for a year,0,khlieng/dispatch,2022-01-14,641,Communication - IRC,Go
+django-todo,active,0,shacker/django-todo,2026-12-09,855,Ticketing,Python;Django
+django-wiki,active,1,django-wiki/django-wiki,2026-10-16,1944,Wikis,Python
+Dnote,active,0,dnote/dnote,2026-11-30,3110,Note-taking & Editors,Go
+DOCAT,active,1,docat-org/docat,2026-12-04,917,Document Management,Python;Docker
+docker-mailserver,active,1,docker-mailserver/docker-mailserver,2026-12-22,19817,Communication - Email - Complete Solutions,Docker
+DockSTARTer,active,1,GhostWriters/DockSTARTer,2026-12-21,2576,Self-hosting Solutions,Shell
+DocPHT,archived,0,docpht/docpht,2024-02-21,166,Note-taking & Editors,PHP
+Docspell,active,1,eikek/docspell,2026-12-12,2364,Document Management,Scala;Java
+Docstore,no commit for a year,0,haldean/docstore,2017-04-04,114,Software Development - Documentation Generators,Javascript
+Documize,active,1,documize/community,2026-05-18,2420,Wikis,Go
+dogbin,no commit for a year,0,dogbin/dogbin,2020-05-15,371,Pastebins,Kotlin
+Dokuwiki,active,1,dokuwiki/dokuwiki,2026-12-23,4772,Wikis,PHP
+Dolibarr,active,1,Dolibarr/dolibarr,2026-12-23,7999,Resource Planning - Enterprise Resource Planning,PHP
+DomainMOD,active,0,domainmod/domainmod,2026-12-12,652,Miscellaneous,PHP
+Domoticz,active,1,domoticz/domoticz,2026-12-22,3859,Internet of Things (IoT),C;C++
+Dot Ledger,no commit for a year,0,dotledger/dotledger,2020-10-29,243,"Money, Budgeting & Management",Ruby
+Dotclear,not on GitHub,1,,,,Blogging Platforms,PHP
+Dovecot,active,1,dovecot/core,2026-12-11,1313,Communication - Email - Mail Delivery Agents,C
+dpaste,active,1,DarrenOfficial/dpaste,2026-11-25,642,Pastebins,Docker
+DPlatform,no commit for a year,0,DFabric/DPlatform-Shell,2018-04-19,273,Self-hosting Solutions,Shell
+draw.io,active,1,jgraph/drawio,2026-12-23,10010,Note-taking & Editors,Javascript
+DreamFactory,active,1,dreamfactorysoftware/dreamfactory,2026-11-18,1794,Software Development - API Management,PHP
+Drift,no commit for a year,0,MaxLeiter/Drift,2023-07-21,1361,Pastebins,TypeScript
+Drupal Commerce,moved,1,drupalcommerce/commerce,2020-09-30,354,E-commerce,PHP
+Drupal,not on GitHub,1,,,,Content Management Systems (CMS),PHP
+DSpace,active,1,DSpace/DSpace,2026-12-21,1124,Document Management - Institutional Repository and Digital Library Software,Java
+dudle,no commit for a year,0,kellerben/dudle,2025-03-10,370,Polls and Events,Ruby
+dyu bookmarks,no commit for a year,0,dyu/bookmarks,2020-02-26,149,Bookmarks and Link Sharing,Java
+dyu comments,no commit for a year,0,dyu/comments,2019-01-20,63,Communication - Social Networks and Forums,Java
+Easy!Appointments,active,1,alextselegidis/easyappointments,2026-11-13,4563,Booking and Scheduling,PHP
+EasyQuickImport,no commit for a year,0,karser/EasyQuickImport,2021-10-13,20,"Money, Budgeting & Management",PHP
+Eclipse Che,active,1,eclipse-che/che,2026-12-22,7172,Software Development - IDE & Tools,Docker;Java
+Economizzer,no commit for a year,0,gugoan/economizzer,2025-04-29,492,"Money, Budgeting & Management",PHP
+EdPaste,no commit for a year,0,eahlys/EdPaste,2022-04-05,36,Pastebins,PHP
+edX,not on GitHub,1,,,,Learning and Courses,Python
+egroupware,active,1,EGroupware/egroupware,2026-12-22,304,Groupware,PHP
+ejabberd,active,1,processone/ejabberd,2026-12-22,6765,Communication - XMPP - Servers,Erlang
+eLabFTW,active,1,elabftw/elabftw,2026-12-21,1521,Content Management Systems (CMS),PHP
+Element,active,1,element-hq/element-web,2026-12-22,13720,Communication - Custom Communication Systems,Javascript
+elevatorsaga,no commit for a year,0,magwo/elevatorsaga,2021-01-04,2561,Games,Javascript
+Elgg,active,1,Elgg/Elgg,2026-12-14,1681,Communication - Social Networks and Forums,PHP
+elixire,not on GitHub,1,,,,File Transfer - Single-click & Drag-n-drop Upload,Python
+emailwiz,active,0,LukeSmithxyz/emailwiz,2026-10-18,2177,Communication - Email - Complete Solutions,Bash
+EmuLinkerSF,no commit for a year,0,God-Weapon/EmuLinkerSF,2023-01-22,56,Games,Java
+Enigma 1/2 BBS,active,1,NuSkooler/enigma-bbs,2026-12-22,685,Communication - Social Networks and Forums,Nodejs;Javascript
+Enigma Reloaded,no commit for a year,0,enigma-reloaded/enigma-reloaded,2021-09-06,63,Communication - Custom Communication Systems,Javascript
+Episodes,no commit for a year,0,guptachetan1997/Episodes,2019-09-01,204,Automation,Python
+EpochTalk,no commit for a year,0,epochtalk/epochtalk,2021-05-11,137,Communication - Social Networks and Forums,Nodejs
+EPrints,moved,1,eprints/eprints,2023-07-31,67,Document Management - Institutional Repository and Digital Library Software,Perl
+Ergo,active,1,ergochat/ergo,2026-12-22,3394,Communication - IRC,Go
+ERPNext,active,1,frappe/erpnext,2026-12-22,42378,Resource Planning - Enterprise Resource Planning,Python
+Erxes,active,1,erxes/erxes,2026-12-22,4123,Ticketing,Javascript
+Espial,active,1,jonschoning/espial,2026-07-26,937,Bookmarks and Link Sharing,Haskell
+EspoCRM,active,1,espocrm/espocrm,2026-12-22,3747,Groupware,PHP
+Etebase (EteSync),active,0,etesync/server,2026-12-22,1781,Calendar & Contacts - CalDAV or CardDAV Servers,Python;Django
+EteSync Web,active,0,etesync/etesync-web,2025-12-28,267,Calendar & Contacts - CalDAV or CardDAV Web-based Clients,Javascript
+EtherCalc,active,0,audreyt/ethercalc,2026-12-18,3071,Office Suites,Nodejs
+Etherpad,active,1,ether/etherpad,2026-12-22,18676,Office Suites,Nodejs
+euterpe,active,0,ironsmile/euterpe,2026-12-18,572,Media Streaming - Audio Streaming,Go
+Evergreen,active,1,evergreen-library-system/Evergreen,2026-12-22,158,Document Management - Integrated Library Systems (ILS),PL;pgSQL
+EveryDocs,active,1,jonashellmann/everydocs-core,2026-12-02,454,Document Management,Ruby
+Exadel CompreFace,no commit for a year,0,exadel-inc/CompreFace,2023-11-14,8466,Automation,Docker;Java;Nodejs
+exatorrent,archived,0,varbhat/exatorrent,2025-05-12,1964,File Transfer - Peer-to-peer Filesharing,Go
+ExBin,no commit for a year,0,m1dnight/exbin,2025-03-21,95,Pastebins,Elixir
+Excision Mail,no commit for a year,0,Excision-Mail/Excision-Mail,2022-06-13,161,Communication - Email - Complete Solutions,Shell;Ansible
+Exim,not on GitHub,1,,,,Communication - Email - Mail Transfer Agents,C
+ExMoney,archived,0,gaynetdinov/ex_money,2019-02-17,164,"Money, Budgeting & Management",Elixir
+explorer,archived,0,soyuka/explorer,2018-02-14,178,File Transfer - Web-based File Managers,Nodejs
+Expressa,active,1,thomas4019/expressa,2026-12-14,451,Content Management Systems (CMS),Nodejs
+Family Accounting Tool,active,1,nymanjens/facto,2026-12-21,384,"Money, Budgeting & Management",Scala
+farmOS,active,1,farmOS/farmOS,2026-12-19,1407,Resource Planning,PHP
+Fava,active,1,beancount/fava,2026-12-19,2649,"Money, Budgeting & Management",Python
+Fedora Commons Repository,active,1,fcrepo/fcrepo,2026-12-15,256,Document Management - Institutional Repository and Digital Library Software,Java
+feed2toot,not on GitHub,0,,,,Automation,Python
+FeedHQ,active,0,feedhq/feedhq,2018-11-03,579,Feed Readers,Python
+Feedka,no commit for a year,0,drabkirn/feedka,2022-11-08,20,Polls and Events,Ruby
+feedmixer,active,0,cristoper/feedmixer,2026-12-11,236,Automation,Python
+Feedpushr,active,0,ncarlier/feedpushr,2025-05-02,388,Feed Readers,Go
+FHEM,not on GitHub,1,,,,Internet of Things (IoT),Perl
+fiche,no commit for a year,0,solusipse/fiche,2018-12-20,1563,Pastebins,C
+Fider,active,1,getfider/fider,2026-12-18,4692,Polls and Events,Go
+filebrowser,archived,0,filebrowser/filebrowser,2026-07-28,35798,File Transfer - Web-based File Managers,Go
+FileGator,active,1,filegator/filegator,2026-12-22,3107,File Transfer - Web-based File Managers,PHP
+FilePizza,active,0,kern/filepizza,2026-11-30,10322,File Transfer - Peer-to-peer Filesharing,Nodejs
+Files Sharing,active,1,axeloz/filesharing,2026-12-11,295,File Transfer - Single-click & Drag-n-drop Upload,PHP
+FileShelter,active,0,epoupon/fileshelter,2026-03-01,533,File Transfer - Single-click & Drag-n-drop Upload,C++
+Filestash,active,1,mickael-kerjean/filestash,2026-12-22,14990,File Transfer - Web-based File Managers,Go
+filite,no commit for a year,0,raftario/filite,2023-04-16,189,Pastebins,Rust
+Firefly III,active,1,firefly-iii/firefly-iii,2026-12-21,25553,"Money, Budgeting & Management",PHP
+Firefox Account Server,active,1,mozilla/fxa,2026-12-23,698,Bookmarks and Link Sharing,"Nodejs, Java"
+Firefox Sync Server,moved,0,mozilla-services/syncserver,2023-08-30,1971,Bookmarks and Link Sharing,Python
+FireShare,no commit for a year,0,auspham/FireShare,2023-07-09,33,File Transfer - Single-click & Drag-n-drop Upload,Nodejs
+Firezone,active,1,firezone/firezone,2026-12-23,9228,Miscellaneous,Elixir;Ruby
+Flame,active,0,pawelmalak/flame,2026-04-25,6703,Personal Dashboards,Nodejs
+FLAP,not on GitHub,0,,,,Self-hosting Solutions,Docker;Shell
+Flarum,active,1,flarum/flarum,2026-12-21,16455,Communication - Social Networks and Forums,PHP
+FlashPaper,active,0,AndrewPaglusch/FlashPaper,2026-12-18,531,Pastebins,PHP
+FlaskBB,active,0,flaskbb/flaskbb,2026-12-21,2663,Communication - Social Networks and Forums,Python
+Flatdoc,not on GitHub,0,,,,Software Development - Documentation Generators,Javascript
+Flextype,no commit for a year,0,flextype/flextype,2022-11-19,588,Content Management Systems (CMS),PHP
+Flox,archived,0,devfake/flox,2026-07-05,1346,Miscellaneous,PHP
+FluxBB,no commit for a year,0,fluxbb/fluxbb,2021-05-11,543,Communication - Social Networks and Forums,PHP
+Flyspray,no commit for a year,0,flyspray/flyspray,2025-12-17,385,Ticketing,PHP
+Focalboard,no commit for a year,0,mattermost-community/focalboard,2025-06-11,26587,Task Management & To-do Lists,Nodejs;Go
+FoodCoopShop,active,1,foodcoopshop/foodcoopshop,2026-12-22,124,Community-Supported Agriculture (CSA),PHP
+Foodsoft,active,1,foodcoops/foodsoft,2026-12-18,362,Community-Supported Agriculture (CSA),Ruby
+form.io,not on GitHub,0,,,,Software Development - API Management,Nodejs
+formspree,archived,0,formspree/formspree,2019-11-13,2741,Miscellaneous,Python
+Formtools,not on GitHub,0,,,,Blogging Platforms,PHP
+Fossil,not on GitHub,1,,,,Software Development - Project Management,C
+frab,active,0,frab/frab,2026-11-08,730,Conference Management,Ruby
+Framadate,not on GitHub,1,,,,Polls and Events,PHP
+FreedomBone,not on GitHub,0,,,,Self-hosting Solutions,Shell
+FreedomBox,not on GitHub,1,,,,Self-hosting Solutions,Python;Other
+Freenet,active,1,hyphanet/fred,2026-09-19,1237,Communication - Custom Communication Systems,Java
+Freepbx,not on GitHub,1,,,,Communication - SIP,PHP
+FreeScout,active,1,freescout-help-desk/freescout,2026-12-19,4738,Ticketing,PHP
+FreeSWITCH,not on GitHub,1,,,,Communication - SIP,C
+FreshRSS,active,1,FreshRSS/FreshRSS,2026-12-23,16836,Feed Readers,PHP
+Friendica,active,1,friendica/friendica,2026-12-22,1702,Communication - Social Networks and Forums,PHP
+FriendsRadio,no commit for a year,0,xouabita/friends-radio,2017-10-09,26,Media Streaming - Audio Streaming,Nodejs
+Fugacious,no commit for a year,0,fugacious/fugacious,2022-12-13,114,Pastebins,Ruby
+Full-Text RSS,not on GitHub,0,,,,Feed Readers,PHP
+Funkwhale,not on GitHub,1,,,,Media Streaming - Audio Streaming,Python;Django
+Fusio,active,1,apioo/fusio,2026-12-17,2134,Software Development - API Management,PHP
+FusionPBX,active,1,fusionpbx/fusionpbx,2026-12-22,1112,Communication - SIP,PHP
+Fussel,active,0,cbenning/fussel,2026-12-15,331,Photo and Video Galleries,Python
+fx,no commit for a year,0,metrue/fx,2023-10-24,2225,Software Development - FaaS & Serverless,Go
+Galene,active,1,jech/galene,2026-12-03,1475,Communication - Custom Communication Systems,Go
+Galette,not on GitHub,1,,,,"Money, Budgeting & Management",PHP
+Gallery CSS,archived,0,benschwarz/gallery-css,2016-01-21,1127,Photo and Video Galleries,CSS
+Gancio,not on GitHub,1,,,,Polls and Events,Nodejs
+GarageHQ,not on GitHub,1,,,,File Transfer - Object Storage & File Servers,Rust
+GateOne,no commit for a year,0,liftoff/GateOne,2017-11-25,6280,Gateways and Terminal Sharing,Python
+Geekmarks,no commit for a year,0,dimonomid/geekmarks,2024-10-09,581,Bookmarks and Link Sharing,Go
+Genea.app,no commit for a year,1,genea-app/genea-app,2025-12-12,290,Genealogy,Javascript
+GeneWeb,active,1,geneweb/geneweb,2026-12-22,413,Genealogy,OCaml
+Geo2tz,active,1,noandrea/geo2tz,2026-12-12,99,Maps and Global Positioning System (GPS),Go;Docker
+Gerbera,active,1,gerbera/gerbera,2026-12-22,1418,Media Streaming - Multimedia Streaming,C++
+GetSimple CMS,no commit for a year,0,GetSimpleCMS/GetSimpleCMS,2025-02-28,417,Content Management Systems (CMS),PHP
+Ghost,active,1,TryGhost/Ghost,2026-12-23,56083,Blogging Platforms,Nodejs
+Ghostfolio,active,1,ghostfolio/ghostfolio,2026-12-22,9892,"Money, Budgeting & Management",Docker;Nodejs
+Gibbon,active,1,GibbonEdu/core,2026-12-09,654,Learning and Courses,PHP
+Gigablast,no commit for a year,0,gigablast/open-source-search-engine,2024-01-10,1605,Search Engines,C++
+Git Annex,not on GitHub,1,,,,File Transfer & Synchronization,Haskell
+Git WebUI,no commit for a year,0,alberthier/git-webui,2017-11-10,878,Software Development - Project Management,Python
+Gitblit,no commit for a year,0,gitblit-org/gitblit,2025-06-14,2362,Software Development - Project Management,Java
+gitbucket,active,1,gitbucket/gitbucket,2026-12-21,9434,Software Development - Project Management,Scala;Java
+Gitea,active,1,go-gitea/gitea,2026-12-23,59789,Software Development - Project Management,Go
+Gitit,active,1,jgm/gitit,2026-11-14,2285,Wikis,Haskell
+GitLab,not on GitHub,1,,,,Software Development - Project Management,Ruby
+Gitlist,active,0,klaussilveira/gitlist,2026-12-14,2949,Software Development - Project Management,PHP
+Gitolite,active,0,sitaramc/gitolite,2026-12-22,8598,Software Development - Project Management,Perl
+Gitpod,archived,0,gitpod-io/self-hosted,2020-10-16,235,Software Development - IDE & Tools,Go;Docker
+GitPrep,active,0,yuki-kimoto/gitprep,2026-12-07,935,Software Development - Project Management,Perl
+Gladys,active,1,GladysAssistant/Gladys,2026-12-21,3299,Internet of Things (IoT),Nodejs
+GlitchTip,not on GitHub,1,,,,Ticketing,Python
+Glosa,no commit for a year,0,glosa/glosa-server,2024-03-19,82,Communication - Social Networks and Forums,Java
+Glowing Bear,active,1,glowing-bear/glowing-bear,2026-08-06,982,Communication - IRC,Javascript
+GNU FM,not on GitHub,0,,,,Media Streaming - Audio Streaming,PHP
+GNU social,not on GitHub,0,,,,Communication - Social Networks and Forums,PHP
+GNUnet,not on GitHub,1,,,,Communication - Custom Communication Systems,C
+goBrowser,no commit for a year,0,xataz/gobrowser,2018-01-24,111,File Transfer - Web-based File Managers,Go
+Goeland,active,1,slurdge/goeland,2026-12-22,211,Feed Readers,Go
+Gogs,active,1,gogs/gogs,2026-11-25,48061,Software Development - Project Management,Go
+Gokapi,active,1,Forceu/Gokapi,2026-12-14,3090,File Transfer - Single-click & Drag-n-drop Upload,Go
+golinks,not on GitHub,0,,,,Bookmarks and Link Sharing,Go
+Gollum,no commit for a year,0,gollum/gollum,2025-08-31,14364,Wikis,Ruby
+gonic,active,1,sentriz/gonic,2026-12-15,2691,Media Streaming - Audio Streaming,Go
+Goodwork,active,0,Hasnayeen/invobook,2026-12-20,2232,Software Development - Project Management,PHP
+google-webfonts-helper,active,1,majodev/google-webfonts-helper,2026-10-01,13096,Miscellaneous,Nodejs
+goploader,archived,1,depado/goploader,2026-12-15,304,File Transfer - Single-click & Drag-n-drop Upload,Go
+goshorly,not on GitHub,0,,,,URL Shorteners,Go
+Gosora,no commit for a year,0,Azareal/Gosora,2021-07-29,169,Communication - Social Networks and Forums,Go
+Gossa,no commit for a year,0,pldubouilh/gossa,2025-07-21,1102,File Transfer - Web-based File Managers,Go
+Gotify,active,1,gotify/server,2026-12-22,16602,Communication - Custom Communication Systems,Go
+graph-vl,no commit for a year,0,verifid/graph-vl,2025-10-29,68,Miscellaneous,Python
+GraphHopper,active,1,graphhopper/graphhopper,2026-12-17,6861,Maps and Global Positioning System (GPS),Java
+Grist,active,1,gristlabs/grist-core,2026-12-22,12236,Office Suites,Nodejs;Python
+gritttt-rss,no commit for a year,0,nhoening/gritttt-rss,2016-09-17,48,Feed Readers,Python
+Groceri.es,no commit for a year,0,juriansluiman/groceri.es,2022-07-03,391,Recipe Management,Python
+grocy,active,1,grocy/grocy,2026-12-20,9797,Resource Planning,PHP
+Groove Basin,no commit for a year,0,andrewrk/groovebasin,2021-03-05,1963,Media Streaming - Audio Streaming,Nodejs
+Group Office,active,1,Intermesh/groupoffice,2026-12-22,291,Groupware,PHP
+GRR,active,1,JeromeDevome/GRR,2026-12-21,117,"Money, Budgeting & Management",PHP
+Guacamole,not on GitHub,1,,,,Gateways and Terminal Sharing,Java;C
+h5ai,no commit for a year,0,lrsjng/h5ai,2021-01-24,6075,File Transfer - Web-based File Managers,PHP
+Habitica,active,1,HabitRPG/habitica,2026-12-21,14388,Personal Dashboards,Nodejs
+Hackershare,no commit for a year,0,hackershare/hackershare,2024-03-17,675,Bookmarks and Link Sharing,Ruby
+Hakatime,no commit for a year,0,mujx/hakatime,2024-04-04,688,Software Development - IDE & Tools,Haskell
+Hapttic,no commit for a year,0,jsoendermann/hapttic,2019-02-27,188,Software Development - API Management,Go
+Haraka,active,1,haraka/Haraka,2026-12-20,5658,Communication - Email - Mail Transfer Agents,Javascript
+Hastebin,no commit for a year,0,zneix/haste-server,2021-05-20,91,Pastebins,Nodejs
+Hasura,active,1,hasura/graphql-engine,2026-12-22,32125,Software Development - API Management,Haskell
+Hauk,active,0,bilde2910/Hauk,2026-11-28,958,Maps and Global Positioning System (GPS),PHP
+Haven,active,1,havenweb/haven,2026-12-11,825,Blogging Platforms,Ruby
+Hawkpost,no commit for a year,0,whitesmith/hawkpost,2024-09-24,948,Communication - Custom Communication Systems,Python
+Headphones,no commit for a year,0,rembo10/headphones,2025-06-01,3771,Automation,Python
+Healthchecks,active,1,healthchecks/healthchecks,2026-12-21,10641,Automation,Python
+HedgeDoc,active,1,hedgedoc/hedgedoc,2026-12-19,7631,Note-taking & Editors,TypeScript
+Heimdall,active,1,linuxserver/Heimdall,2026-12-22,9451,Personal Dashboards,PHP
+Hellowlol HTPC Manager fork,no commit for a year,0,Hellowlol/HTPC-Manager,2019-02-03,342,Media Streaming - Video Streaming,Python
+Helpy,no commit for a year,0,helpyio/helpy,2021-10-20,2466,Ticketing,Ruby
+Hextris,no commit for a year,0,Hextris/hextris,2022-02-08,2456,Games,HTML5
+Hiccup,no commit for a year,0,ashwin-pc/hiccup,2025-08-09,194,Personal Dashboards,HTML5
+hitobito,active,1,hitobito/hitobito,2026-12-22,485,Polls and Events,Ruby
+Home Assistant,active,1,home-assistant/core,2026-12-22,93123,Internet of Things (IoT),Python
+homebank-converter,no commit for a year,0,Binnette/homebank-converter,2025-12-10,56,Automation,HTML5
+homebox,no commit for a year,0,progmaticltd/homebox,2024-07-16,495,Communication - Email - Complete Solutions,Shell
+HomeGallery,active,1,xemle/home-gallery,2026-11-07,1218,Photo and Video Galleries,Nodejs
+homehost,active,0,ridhwaans/homehost,2026-06-11,1200,Media Streaming - Multimedia Streaming,Nodejs
+HomelabOS,not on GitHub,1,,,,Self-hosting Solutions,Docker
+Homepage,no commit for a year,1,tomershvueli/homepage,2021-05-09,326,Personal Dashboards,PHP
+Homer,active,1,homer-dashboard/homer,2026-12-22,11800,Personal Dashboards,HTML5
+Hoppscotch,active,1,hoppscotch/hoppscotch,2026-11-27,81197,Software Development - API Management,Nodejs;Vue;Nuxt
+Horahora,moved,0,horahoradev/horahora,2023-11-14,838,Archiving and Digital Preservation (DP),Go
+Horde,archived,0,horde/horde,2017-10-03,242,Groupware,PHP
+Hospital Run,archived,0,HospitalRun/hospitalrun-server,2023-01-09,881,"Money, Budgeting & Management",Nodejs
+Hotglue,active,0,k0a1a/hotglue2,2026-11-04,378,Blogging Platforms,PHP
+HRCloud2,active,0,zelon88/HRCloud2,2026-11-30,218,Groupware,PHP
+HRConvert2,active,0,zelon88/HRConvert2,2026-12-20,1410,Automation,PHP
+htmly,active,1,danpros/htmly,2026-01-25,1370,Blogging Platforms,PHP
+HttPlaceholder,active,0,dukeofharen/httplaceholder,2026-08-19,121,Software Development - IDE & Tools,C#
+Hub20,not on GitHub,0,,,,"Money, Budgeting & Management",Docker;Python
+HuBoard,no commit for a year,0,huboard/huboard,2016-07-28,1710,Ticketing,Ruby
+Hubzilla,not on GitHub,1,,,,Communication - Social Networks and Forums,PHP
+Huginn,active,1,huginn/huginn,2026-12-21,50867,Automation,Ruby
+HumHub,active,1,humhub/humhub,2026-12-21,6802,Communication - Social Networks and Forums,PHP
+HyperKitty,not on GitHub,1,,,,Communication - Email - Mailing Lists and Newsletters,Python
+"I, Librarian",active,1,mkucej/i-librarian-free,2026-11-17,359,Document Management,PHP
+Icecast 2,not on GitHub,1,,,,Media Streaming - Multimedia Streaming,C
+ICEcoder,archived,0,icecoder/ICEcoder,2023-12-14,1416,Software Development - IDE & Tools,PHP
+IceHrm,active,0,gamonoid/icehrm,2026-12-22,743,Human Resources Management (HRM),PHP
+IFM,active,1,misterunknown/ifm,2026-11-16,372,File Transfer - Web-based File Managers,PHP
+IHateMoney,active,1,spiral-project/ihatemoney,2026-12-06,1401,"Money, Budgeting & Management",Docker;Python
+IHateToBudget,archived,0,lebriton/ihatetobudget,2022-12-23,144,"Money, Budgeting & Management",Docker;Python
+ILIAS,active,1,ILIAS-eLearning/ILIAS,2026-12-21,519,Learning and Courses,PHP
+image-uploader,no commit for a year,0,daggy1234/image-uploader,2021-06-06,16,File Transfer - Single-click & Drag-n-drop Upload,Rust
+ImageStore,no commit for a year,0,gregordr/ImageStore,2024-05-27,706,Photo and Video Galleries,Nodejs;Docker
+imgproxy,active,1,imgproxy/imgproxy,2026-12-21,11265,Proxy,Go;Docker
+imgpush,active,0,hauxir/imgpush,2026-12-02,359,File Transfer - Single-click & Drag-n-drop Upload,Python
+IMP,not on GitHub,0,,,,Communication - Email - Webmail Clients,PHP
+Inboxen,moved,1,Inboxen/Inboxen,2024-11-30,2,Communication - Email - Complete Solutions,Python
+indico,active,1,indico/indico,2026-12-22,2141,Conference Management,Python
+InfCloud,not on GitHub,0,,,,Calendar & Contacts - CalDAV or CardDAV Web-based Clients,Javascript
+Infinoted,active,0,gobby/gobby,2026-05-02,584,Office Suites,C++
+inlets,not on GitHub,0,,,,Proxy,Go;Docker
+InspIRCd,active,1,inspircd/inspircd,2026-12-18,1367,Communication - IRC,C++
+instant.io,active,0,webtorrent/instant.io,2026-05-25,3601,File Transfer - Peer-to-peer Filesharing,Nodejs
+InvenioRDM,not on GitHub,1,,,,Document Management - Institutional Repository and Digital Library Software,Python
+Inventaire,moved,1,inventaire/inventaire,2025-05-16,463,"Money, Budgeting & Management",Nodejs
+Inventree,active,1,inventree/InvenTree,2026-12-23,8244,"Money, Budgeting & Management",Python
+Invidious,active,1,iv-org/invidious,2026-12-14,26437,Media Streaming - Video Streaming,Crystal
+Invoice Ninja,active,1,invoiceninja/invoiceninja,2026-11-29,10775,"Money, Budgeting & Management",PHP
+InvoicePlane,active,1,InvoicePlane/InvoicePlane,2026-12-16,3327,"Money, Budgeting & Management",PHP
+iodine,active,0,yarrick/iodine,2026-12-11,8059,Proxy,C
+iRedMail,active,1,iredmail/iRedMail,2026-11-27,1864,Communication - Email - Complete Solutions,Shell
+IronFunctions,no commit for a year,0,iron-io/functions,2018-08-20,3207,Software Development - FaaS & Serverless,Go
+Islandora,active,1,Islandora/islandora,2026-12-18,159,Document Management - Institutional Repository and Digital Library Software,PHP
+Isotope Mail,no commit for a year,0,manusa/isotope-mail,2019-12-08,242,Communication - Email - Webmail Clients,Docker;Java
+Isso,active,1,isso-comments/isso,2026-12-08,5315,Communication - Social Networks and Forums,Python
+jackal,archived,0,ortuman/jackal,2023-03-01,1423,Communication - XMPP - Servers,Go
+Jam,no commit for a year,0,jam-systems/jam,2022-12-08,1314,Communication - Custom Communication Systems,Docker;Node.js
+Jami,not on GitHub,1,,,,Communication - Custom Communication Systems,C++
+JARR,active,1,jaesivsm/JARR,2026-09-29,130,Feed Readers,Python
+JD Esurvey,archived,0,JD-Software/JDeSurvey,2021-06-25,234,Polls and Events,Java
+Jellyfin,active,1,jellyfin/jellyfin,2026-12-22,60808,Media Streaming - Multimedia Streaming,C#
+Jina,archived,0,jina-ai/serve,2025-03-24,21846,Search Engines,Python
+jingo,no commit for a year,0,claudioc/jingo,2021-01-16,1014,Wikis,Nodejs
+Jirafeau,not on GitHub,1,,,,File Transfer - Single-click & Drag-n-drop Upload,PHP
+Jitsi Meet,active,1,jitsi/jitsi-meet,2026-12-23,30485,Communication - Custom Communication Systems,Javascript
+Jitsi Video Bridge,active,1,jitsi/jitsi-videobridge,2026-12-23,3118,Communication - Custom Communication Systems,Java
+Jmz HomeProxy,no commit for a year,0,JmzTaylor/homelab_proxy,2021-06-07,23,Personal Dashboards,PHP
+Joomla!,active,1,joomla/joomla-cms,2026-12-22,5180,Content Management Systems (CMS),PHP
+Joplin,active,1,laurent22/joplin,2026-12-22,57784,Note-taking & Editors,Nodejs
+Journal,deleted or private,0,inoda/journal,,,Miscellaneous,Ruby
+JS Bin,no commit for a year,0,jsbin/jsbin,2025-06-23,4417,Software Development - IDE & Tools,Nodejs
+JSXC,no commit for a year,0,jsxc/jsxc,2024-08-09,728,Communication - XMPP - Web Clients,Javascript
+Judge0 CE,active,1,judge0/judge0,2026-12-20,4543,Software Development - IDE & Tools,Ruby
+juntagrico,active,1,juntagrico/juntagrico,2026-12-19,56,Community-Supported Agriculture (CSA),Python
+JupyterLab,active,1,jupyterlab/jupyterlab,2026-12-21,15471,Software Development - IDE & Tools,Python;Docker
+Kallithea,not on GitHub,0,,,,Software Development - Project Management,Python
+Kamailio,active,1,kamailio/kamailio,2026-12-22,3031,Communication - SIP,C
+Kanbana,no commit for a year,0,SrGMC/kanbana,2023-06-07,67,Task Management & To-do Lists,Nodejs
+Kanboard,active,1,kanboard/kanboard,2026-12-23,10028,Task Management & To-do Lists,PHP
+Karaoke Forever,not on GitHub,0,,,,Media Streaming - Multimedia Streaming,Nodejs
+Kavita,active,1,Kareadita/Kavita,2026-12-21,12366,Document Management - E-books,.NET Core;Docker
+Kazoo,no commit for a year,0,2600hz/kazoo,2024-03-12,994,Communication - SIP,Erlang
+kcal,active,0,kcal-app/kcal,2026-12-19,359,Recipe Management,PHP
+KChat,active,0,php-kchat/kchat,2026-12-15,156,Communication - Custom Communication Systems,PHP
+keeweb,active,0,keeweb/keeweb,2026-05-08,13059,Password Managers,HTML5
+Keila,active,1,pentacent/keila,2026-12-18,2280,Communication - Email - Mailing Lists and Newsletters,Elixir
+Kerberos.io,archived,0,kerberos-io/kerberos-docker,2023-01-05,100,Media Streaming - Video Streaming,C++
+KeystoneJS,active,1,keystonejs/keystone,2026-12-10,10012,Content Management Systems (CMS),Nodejs
+Kibitzr,active,1,kibitzr/kibitzr,2026-04-08,720,Automation,Python
+Kimai,active,1,kimai/kimai,2026-12-22,5226,Miscellaneous,PHP
+King Phisher,active,0,CrimsonForge-io/king-phisher,2026-04-30,2628,Miscellaneous,Python
+Kinto,not on GitHub,1,,,,File Transfer & Synchronization,Python
+Kiwi IRC,active,1,kiwiirc/kiwiirc,2026-05-03,992,Communication - IRC,Nodejs
+Klaus,active,0,jonashaag/klaus,2026-11-13,708,Software Development - Project Management,Python
+Kleeja,active,0,kleeja/kleeja,2026-12-14,199,File Transfer - Single-click & Drag-n-drop Upload,PHP
+Known,active,1,idno/idno,2026-12-23,1131,Blogging Platforms,PHP
+koel,active,1,koel/koel,2026-12-19,17392,Media Streaming - Audio Streaming,PHP
+Koha,active,1,Koha-Community/Koha,2026-12-17,603,Document Management - Integrated Library Systems (ILS),Perl
+Koillection,active,1,benjaminjonard/koillection,2026-12-16,1369,Miscellaneous,PHP
+Kolab,not on GitHub,0,,,,Groupware,C++;Python;PHP
+Komga,active,1,gotson/komga,2026-12-16,6954,Document Management - E-books,Java;Docker
+Kong,active,1,Kong/kong,2026-12-15,44534,Software Development - API Management,Lua
+Kontalk,not on GitHub,0,,,,Communication - XMPP - Servers,Java
+KooZic,no commit for a year,0,DocMarty84/koozic,2020-10-10,91,Media Streaming - Audio Streaming,Python
+Kopano,not on GitHub,0,,,,Groupware,C;Python;PHP
+Krayin,active,1,krayin/laravel-crm,2026-11-27,24405,Automation,PHP
+Kresus,active,1,kresusapp/kresus,2026-12-22,346,"Money, Budgeting & Management",Nodejs
+Kriss Feed,active,1,tontof/kriss_feed,2026-07-29,293,Feed Readers,PHP
+Kutt,active,1,thedevs-network/kutt,2026-12-21,11250,URL Shorteners,Nodejs
+Kyélà,active,0,abienvenu/Kyela,2026-12-09,30,Polls and Events,PHP
+Lancache,active,1,lancachenet/monolithic,2026-12-06,918,Miscellaneous,Docker;Shell
+Lavagna,archived,0,digitalfondue/lavagna,2023-03-17,642,Software Development - Project Management,Java
+Lazylead,no commit for a year,0,dgroup/lazylead,2023-09-06,73,Software Development - Project Management,Ruby
+LazyLibrarian,not on GitHub,1,,,,Automation,Python
+LBRY,active,0,lbryio/lbry.com,2026-11-03,263,Media Streaming - Multimedia Streaming,PHP
+Leanote,no commit for a year,0,leanote/leanote,2021-08-15,11661,Note-taking & Editors,Go
+Leantime,active,1,Leantime/leantime,2026-12-23,12250,Software Development - Project Management,PHP
+LeapChat,no commit for a year,0,cryptag/leapchat,2023-09-06,185,Communication - Custom Communication Systems,Javascript
+LedgerSMB,active,1,ledgersmb/LedgerSMB,2026-12-21,586,Resource Planning - Enterprise Resource Planning,Perl
+Leed,active,1,LeedRSS/Leed,2026-12-11,237,Feed Readers,PHP
+Legend of the Green Dragon,archived,0,lotgd/core,2021-09-13,159,Games,PHP
+Lemmy,active,1,LemmyNet/lemmy,2026-12-21,14721,Communication - Social Networks and Forums,Rust
+Leon,active,1,leon-ai/leon,2026-12-21,17798,Automation,Nodejs
+Leselys,no commit for a year,0,toxinu/leselys,2020-12-02,226,Feed Readers,Python
+Lets-Chat,archived,0,sdelements/lets-chat,2019-10-03,9781,Communication - Custom Communication Systems,Nodejs
+Libervia,not on GitHub,1,,,,Communication - XMPP - Web Clients,Python
+Libreddit,moved,0,libreddit/libreddit,2025-02-15,5196,Communication - Social Networks and Forums,Rust
+LibreNews,no commit for a year,0,milesmcc/librenews,2021-12-21,90,Communication - Custom Communication Systems,Python
+librengine,moved,0,liameno/librengine,2023-06-19,78,Search Engines,C++
+LibrePhotos,active,1,LibrePhotos/librephotos,2026-12-21,8248,Photo and Video Galleries,Python
+LibreTime,active,1,libretime/libretime,2026-12-20,946,Media Streaming - Audio Streaming,PHP
+Lidarr,active,1,Lidarr/Lidarr,2026-12-20,5911,Automation,C#
+Lila,active,1,lichess-org/lila,2026-12-22,19186,Games,Scala
+LimeSurvey,active,1,LimeSurvey/LimeSurvey,2026-12-22,3825,Polls and Events,PHP
+Link-shortener-bot,no commit for a year,0,tommyku/link-shortener-front-end,2017-09-29,4,URL Shorteners,Ruby
+Link,not on GitHub,0,,,,URL Shorteners,Go
+LinkAce,active,1,Kovah/LinkAce,2026-12-13,3359,Bookmarks and Link Sharing,PHP
+linkding,active,1,sissbruecker/linkding,2026-12-06,11552,Bookmarks and Link Sharing,Docker;Python;Nodejs
+LinkPage,active,0,rhnvrm/linkpage,2026-04-14,143,Personal Dashboards,Go
+linx-server,no commit for a year,0,ZizzyDizzyMC/linx-server,2024-06-27,241,File Transfer - Single-click & Drag-n-drop Upload,Go
+Listmonk,active,1,knadh/listmonk,2026-12-18,24810,Communication - Email - Mailing Lists and Newsletters,Go
+Lite-Reader,active,0,cubny/lite-reader,2026-07-10,44,Feed Readers,PHP
+liteshort,moved,0,132ikl/liteshort,2020-12-30,57,URL Shorteners,Python
+Live Helper Chat,active,1,LiveHelperChat/livehelperchat,2026-12-23,2261,Communication - Custom Communication Systems,PHP
+Livebook,active,1,livebook-dev/livebook,2026-12-22,6077,Note-taking & Editors,Elixir
+LiveKit,active,0,livekit/livekit,2026-12-22,22816,Communication - Custom Communication Systems,Go
+LMS,active,1,epoupon/lms,2026-12-09,1709,Media Streaming - Audio Streaming,C++
+Lobsters,active,0,jcs/lobsters,2026-05-20,31,Bookmarks and Link Sharing,Ruby
+Local Food Nodes,not on GitHub,0,,,,Community-Supported Agriculture (CSA),PHP
+Localizer,archived,0,Borodutch/localizer-backend,2026-10-08,36,Software Development - Localization,Nodejs;Docker
+LocalStack,archived,0,localstack/localstack,2026-03-23,65078,Software Development - FaaS & Serverless,Python;Other
+LogPaste,active,0,mtlynch/logpaste,2026-11-06,341,Pastebins,Go
+Loomio,active,1,loomio/loomio,2026-12-22,2639,Communication - Social Networks and Forums,Ruby
+Lowdefy,active,1,lowdefy/lowdefy,2026-12-11,3031,Software Development - IDE & Tools,Nodejs
+Lstu,no commit for a year,0,ldidry/lstu,2024-05-17,214,URL Shorteners,Perl
+lufi,not on GitHub,0,,,,File Transfer - Single-click & Drag-n-drop Upload,Perl
+Lura,active,1,luraproject/lura,2026-12-21,6807,Software Development - API Management,Go
+lutim,active,0,ldidry/lutim,2026-12-16,180,File Transfer - Single-click & Drag-n-drop Upload,Perl
+Lychee,active,1,LycheeOrg/Lychee,2026-12-21,4352,Photo and Video Galleries,PHP
+Maddy Mail Server,active,1,foxcpp/maddy,2026-12-08,6150,Communication - Email - Complete Solutions,Go
+Magento,active,1,magento/magento2,2026-12-17,12252,E-commerce,PHP
+Magnetico,archived,0,boramalper/magnetico,2022-01-20,3125,File Transfer - Peer-to-peer Filesharing,Python
+Magnetissimo,active,0,sergiotapia/magnetissimo,2026-12-19,3124,File Transfer - Peer-to-peer Filesharing,Elixir
+Mahara,archived,0,MaharaProject/mahara,2023-11-16,120,Learning and Courses,PHP
+Mail-in-a-Box,active,1,mail-in-a-box/mailinabox,2026-11-08,15495,Communication - Email - Complete Solutions,Shell
+MailCare,deleted or private,0,mailcare/mailcare,,,Communication - Email - Webmail Clients,PHP
+MailCatcher,active,0,sj26/mailcatcher,2026-11-10,6782,Communication - Email - Mail Transfer Agents,Ruby
+Mailcow,active,1,mailcow/mailcow-dockerized,2026-12-17,13969,Communication - Email - Complete Solutions,Docker;PHP
+Maildrop,not on GitHub,0,,,,Communication - Email - Mail Transfer Agents,Scala
+MailForm,active,0,Feuerhamster/mailform,2026-02-07,125,Communication - Email - Mail Delivery Agents,Nodejs
+MailHog,no commit for a year,0,mailhog/MailHog,2022-08-02,16228,Communication - Email - Mail Transfer Agents,Go
+Mailman,not on GitHub,1,,,,Communication - Email - Mailing Lists and Newsletters,Python
+Mailpile,no commit for a year,0,mailpile/Mailpile,2023-11-01,8802,Communication - Email - Webmail Clients,Python
+Mailtrain,active,0,Mailtrain-org/mailtrain,2026-11-19,5743,Communication - Email - Mailing Lists and Newsletters,Nodejs
+Mailu,active,1,Mailu/Mailu,2026-12-22,7699,Communication - Email - Complete Solutions,Docker;Python
+MailyGo,not on GitHub,0,,,,Miscellaneous,Go
+MailyHerald,no commit for a year,0,Sology/maily_herald,2018-04-06,570,Communication - Email - Mailing Lists and Newsletters,Ruby
+Mango,archived,0,getmango/Mango,2025-03-23,1770,Document Management - E-books,Crystal
+MantisBT,active,1,mantisbt/mantisbt,2026-12-21,1815,Ticketing,PHP
+MapBBCodeShare,no commit for a year,0,MapBBCode/share.mapbbcode.org,2020-11-05,56,Maps and Global Positioning System (GPS),PHP
+Markdown Edit,no commit for a year,0,georgeOsdDev/markdown-edit,2021-12-29,212,Note-taking & Editors,HTML5
+markdown-tree,no commit for a year,0,mil/markdown-tree,2015-01-24,101,Software Development - Documentation Generators,Ruby
+Mastodon,active,1,mastodon/mastodon,2026-12-22,50809,Communication - Social Networks and Forums,Ruby
+Matrix Console Web,archived,0,matrix-org/matrix-angular-sdk,2016-02-10,28,Communication - Custom Communication Systems,Javascript
+Mattermost,active,1,mattermost/mattermost,2026-12-22,39936,Communication - Custom Communication Systems,Go
+Mautic,active,1,mautic/mautic,2026-12-22,11271,Communication - Email - Mailing Lists and Newsletters,PHP
+Mayan EDMS,not on GitHub,1,,,,Document Management,Python
+Maza ad blocking,active,1,tanrax/maza-ad-blocking,2026-11-17,1874,DNS,Bash
+Mealie,active,1,mealie-recipes/mealie,2026-12-23,14243,Recipe Management,Python
+MediaCMS,active,1,mediacms-io/mediacms,2026-12-17,5215,Media Streaming - Video Streaming,Python;Docker
+Mediagoblin,not on GitHub,1,,,,Photo and Video Galleries,Python
+MediaHut,archived,0,Fortyseven/MediaHut,2022-04-06,26,Photo and Video Galleries,PHP
+Mediawiki,not on GitHub,1,,,,Wikis,PHP
+Medusa,active,1,pymedusa/Medusa,2026-12-12,2007,Automation,Python
+Meemo,deleted or private,0,nebulade/meemo,,,Note-taking & Editors,Nodejs
+Meetable,active,1,aaronpk/Meetable,2026-11-28,171,Polls and Events,PHP
+MeiliSearch,active,1,meilisearch/meilisearch,2026-12-21,60292,Search Engines,Rust
+Mejiro,no commit for a year,0,dmpop/pellicola,2025-05-27,183,Photo and Video Galleries,PHP
+MetaTube,active,0,JVT038/MetaTube,2026-08-25,377,Automation,Python
+Metronome IM,no commit for a year,0,maranda/metronome,2025-11-27,176,Communication - XMPP - Servers,Lua
+MeTube,active,1,alexta69/metube,2026-12-17,15528,Automation,Python;Nodejs;Docker
+MiAOU,active,0,Canop/miaou,2026-12-19,555,Communication - Custom Communication Systems,Nodejs
+Mibew,no commit for a year,0,Mibew/mibew,2024-07-29,478,Communication - Custom Communication Systems,PHP
+Microgit,no commit for a year,0,microgit-com/microgit,2020-08-04,55,Software Development - Project Management,Crystal
+microproxy,no commit for a year,0,thekvs/microproxy,2022-01-01,173,Proxy,Go
+Microweber,active,0,microweber/microweber,2026-12-21,3449,E-commerce,PHP
+Mindmaps,no commit for a year,0,drichard/mindmaps,2021-05-04,2865,Knowledge Management Tools,HTML5
+MindsDB,active,1,mindsdb/mindshub,2026-10-23,39920,Miscellaneous,Python
+Mindustry,active,1,Anuken/Mindustry,2026-12-22,30211,Games,Java
+Minetest,active,1,luanti-org/luanti,2026-12-22,14013,Games,C++
+Miniflux,active,1,miniflux/v2,2026-12-23,10060,Feed Readers,Go
+minimalist-web-notepad,no commit for a year,0,pereorga/minimalist-web-notepad,2024-08-31,1338,Note-taking & Editors,PHP
+MiniNote,no commit for a year,0,muety/mininote,2025-05-26,277,Note-taking & Editors,Nodejs
+Minio,archived,0,minio/minio,2026-02-12,61262,File Transfer - Object Storage & File Servers,Go
+miniserve,active,1,svenstaro/miniserve,2026-12-01,8264,File Transfer - Web-based File Managers,Rust
+Misago,active,1,rafalp/Misago,2026-12-22,2780,Communication - Social Networks and Forums,Python
+MissionKontrol,no commit for a year,0,Mission-Kontrol/MissionKontrol-rails,2021-02-03,13,Miscellaneous,Ruby
+Misskey,active,1,misskey-dev/misskey,2026-12-23,11437,Communication - Social Networks and Forums,Nodejs
+MistServer,active,1,DDVTECH/mistserver,2026-12-14,523,Media Streaming - Multimedia Streaming,C++
+mkaczanowski pastebin,active,0,mkaczanowski/pastebin,2026-04-01,161,Pastebins,Rust
+ML Workspace,no commit for a year,0,ml-tooling/ml-workspace,2023-11-14,3551,Software Development - IDE & Tools,Docker
+Mobilizon,not on GitHub,1,,,,Polls and Events,Elixir
+Modoboa,active,1,modoboa/modoboa,2026-12-19,3548,Communication - Email - Complete Solutions,Python
+MODX,active,1,modxcms/revolution,2026-12-16,1416,Content Management Systems (CMS),PHP
+MoinMoin,active,0,moinwiki/moin-1.9,2026-07-28,150,Wikis,Python
+mojopaste,no commit for a year,0,jhthorsen/app-mojopaste,2022-01-15,40,Pastebins,Perl
+MokinToken,active,0,nexus-uw/mokintoken,2026-11-01,4,Pastebins,PHP
+MongooseIM,active,1,esl/MongooseIM,2026-12-18,1763,Communication - XMPP - Servers,Erlang
+Monica,active,0,monicahq/monica,2026-12-22,26132,Miscellaneous,PHP
+moOde Audio,active,1,moode-player/moode,2026-12-22,1478,Media Streaming - Audio Streaming,PHP
+Moodle,not on GitHub,1,,,,Learning and Courses,PHP
+Moonmoon,no commit for a year,0,moonmoon/moonmoon,2018-11-10,160,Feed Readers,PHP
+Moped,no commit for a year,0,martijnboland/moped,2017-05-21,412,Media Streaming - Audio Streaming,HTML5
+Mopidy MusicBox,archived,0,pimusicbox/mopidy-musicbox-webclient,2020-06-23,395,Media Streaming - Audio Streaming,HTML5
+Mopidy-Party,no commit for a year,0,Lesterpig/mopidy-party,2025-10-12,117,Media Streaming - Audio Streaming,Python
+Mopidy,active,1,mopidy/mopidy,2026-12-13,8618,Media Streaming - Audio Streaming,Python
+Motor Admin,archived,0,motor-admin/motor-admin,2024-05-30,2161,Software Development - IDE & Tools,Ruby
+Movim,active,1,movim/movim,2026-12-20,2085,Communication - Social Networks and Forums,PHP
+mpd,active,1,MusicPlayerDaemon/MPD,2026-12-22,2851,Media Streaming - Audio Streaming,C++
+mStream,active,1,IrosTheBeggar/mStream,2026-12-15,2455,Media Streaming - Audio Streaming,Nodejs
+MTA:SA,active,1,multitheftauto/mtasa-blue,2026-12-22,1929,Games,C++
+Mumble,active,1,mumble-voip/mumble,2026-12-21,8498,Communication - Custom Communication Systems,C++
+Musical Artifacts,active,0,lfzawacki/musical-artifacts,2026-12-21,188,Miscellaneous,Ruby
+musikcube,active,1,clangen/musikcube,2026-12-06,4874,Media Streaming - Audio Streaming,C++
+My Mind,active,0,ondras/my-mind,2026-10-27,3374,Knowledge Management Tools,Javascript
+MyBB,active,1,mybb/mybb,2026-12-11,1251,Communication - Social Networks and Forums,PHP
+myDrive,active,0,subnub/myDrive,2025-03-09,4223,File Transfer & Synchronization,Nodejs
+Myflix,archived,0,farfalleflickan/Myflix,2022-07-04,311,Media Streaming - Video Streaming,Shell
+MyPaas,no commit for a year,0,almarklein/mypaas,2023-05-10,379,Miscellaneous,Python;Docker
+myTinyTodo,active,1,maxpozdeev/mytinytodo,2026-12-14,205,Task Management & To-do Lists,PHP
+Navidrome Music Server,active,1,navidrome/navidrome,2026-12-22,25490,Media Streaming - Audio Streaming,Go;Javascript
+nefarious,active,1,lardbit/nefarious,2026-12-10,1327,Automation,Python
+Neko,active,1,m1k1o/neko,2026-12-10,22848,Gateways and Terminal Sharing,Docker;Go
+Neos,not on GitHub,1,,,,Content Management Systems (CMS),PHP
+Net64+,no commit for a year,0,Tarnadas/net64plus-server,2020-06-26,69,Games,Nodejs
+NewsBlur,active,1,samuelclay/NewsBlur,2026-12-21,7727,Feed Readers,Python
+newsdash,active,0,buzz/newsdash,2026-03-07,65,Feed Readers,Nodejs
+Newspipe,not on GitHub,1,,,,Feed Readers,Python
+Nextcloud,active,1,nextcloud/server,2026-12-23,37999,File Transfer & Synchronization,PHP
+NextCloudPi,active,1,nextcloud/nextcloudpi,2026-11-06,2967,Self-hosting Solutions,Bash;PHP
+Nginx Proxy Manager,active,1,NginxProxyManager/nginx-proxy-manager,2026-12-21,35097,Proxy,Nodejs;Docker
+ngircd,active,1,ngircd/ngircd,2026-12-22,592,Communication - IRC,C
+Nitter,archived,0,zedeus/nitter,2026-10-09,14439,Communication - Social Networks and Forums,Nimble
+nnmm,archived,0,Mechazawa/nnmm,2018-01-19,81,Miscellaneous,PHP
+No Fuss Bookmarks,no commit for a year,0,mapio/nofussbm,2020-12-03,115,Bookmarks and Link Sharing,Python
+NocoDB,active,1,nocodb/nocodb,2026-12-22,65811,Automation,Nodejs
+Node RED,active,1,node-red/node-red,2026-12-18,24012,Internet of Things (IoT),Nodejs
+node-virtual-gamepads,no commit for a year,0,jehervy/node-virtual-gamepads,2023-12-14,234,Games,Nodejs;CoffeScript
+NodeBB,active,1,NodeBB/NodeBB,2026-12-22,15269,Communication - Social Networks and Forums,Nodejs
+Nominatim,active,1,osm-search/Nominatim,2026-12-22,4597,Maps and Global Positioning System (GPS),C
+Noosfero,not on GitHub,1,,,,Content Management Systems (CMS),Ruby
+Notea,archived,0,notea-org/notea,2025-11-15,2132,Note-taking & Editors,Nodejs
+NoteHub,archived,0,chmllr/notehub,2018-02-16,275,Pastebins,Nodejs
+Notes'n'Todos,no commit for a year,0,larspontoppidan/notesntodos,2021-06-11,27,Note-taking & Editors,Python
+Notica,active,0,tanner37/Notica,2026-11-26,360,Miscellaneous,Nodejs
+nsupdate.info,active,0,nsupdate-info/nsupdate.info,2026-12-13,1140,DNS,Python
+ntfy,active,1,binwiederhier/ntfy,2026-12-22,36272,Communication - Custom Communication Systems,Go
+Nullboard,no commit for a year,1,apankrat/nullboard,2023-11-05,4141,Task Management & To-do Lists,Javascript
+NymphCast,active,1,MayaPosch/NymphCast,2026-01-10,2574,Media Streaming - Multimedia Streaming,C++
+Oblecto,active,0,robinp7720/Oblecto,2026-12-22,184,Media Streaming - Video Streaming,Nodejs
+october,active,1,octobercms/october,2026-12-18,11148,Content Management Systems (CMS),PHP
+Octobox,active,1,octobox/octobox,2026-12-22,4498,Software Development - Project Management,Ruby
+Oddmuse,no commit for a year,0,kensanata/oddmuse,2025-07-25,91,Note-taking & Editors,Perl
+Oddworks,not on GitHub,0,,,,Media Streaming - Video Streaming,Nodejs
+Odoo,active,1,odoo/odoo,2026-12-22,56641,Resource Planning - Enterprise Resource Planning,Python
+OFBiz,not on GitHub,1,,,,Resource Planning - Enterprise Resource Planning,Java
+Olaris,not on GitHub,0,,,,Media Streaming - Video Streaming,Go
+OliveTin,active,1,OliveTin/OliveTin,2026-12-21,3931,Automation,Go
+Ombi,active,1,Ombi-app/Ombi,2026-11-06,4109,Miscellaneous,C#
+Omeka,active,1,omeka/Omeka,2026-12-22,567,Content Management Systems (CMS),PHP
+OneDev,not on GitHub,1,,,,Software Development - Project Management,Java
+oneye,archived,0,oneye/oneye,2021-01-06,103,Gateways and Terminal Sharing,PHP
+OnionShare,active,1,onionshare/onionshare,2026-12-07,7335,File Transfer - Single-click & Drag-n-drop Upload,Python
+ONLYOFFICE,active,1,ONLYOFFICE/DocumentServer,2026-11-13,7229,Office Suites,Nodejs
+OnTrack,deleted or private,0,inoda/ontrack,,,"Money, Budgeting & Management",Ruby;React
+Open Conference Systems (OCS),archived,0,pkp/ocs,2019-09-03,95,Conference Management,PHP
+Open eClass,active,1,gunet/openeclass,2026-12-16,173,Learning and Courses,PHP
+Open Event Server,archived,0,fossasia/open-event-server,2024-03-25,2996,Polls and Events,Python
+Open Food Network,active,1,openfoodfoundation/openfoodnetwork,2026-12-22,1313,Community-Supported Agriculture (CSA),Ruby
+Open Source POS,active,1,opensourcepos/opensourcepos,2026-12-20,4565,E-commerce,PHP
+Open Source Routing Machine (OSRM),active,1,Project-OSRM/osrm-backend,2026-12-17,8317,Maps and Global Positioning System (GPS),C++
+Open Streaming Platform,not on GitHub,0,,,,Media Streaming - Video Streaming,Python
+OpenBazaar,archived,0,OpenBazaar/openbazaar-go,2020-11-20,988,E-commerce,Go
+OpenCart,active,1,opencart/opencart,2026-12-21,8253,E-commerce,PHP
+OpenCFP,active,0,opencfp/opencfp,2026-12-07,542,Conference Management,PHP
+OpenFaaS,active,0,openfaas/faas,2026-12-17,26277,Software Development - FaaS & Serverless,Go
+Openfire,active,1,igniterealtime/Openfire,2026-12-21,3074,Communication - XMPP - Servers,Java
+OpenGTS,not on GitHub,0,,,,Maps and Global Positioning System (GPS),Java
+openHAB,active,1,openhab/openhab-core,2026-12-22,1173,Internet of Things (IoT),Java
+OpenMediaVault,active,1,openmediavault/openmediavault,2026-12-22,7163,Self-hosting Solutions,PHP
+Openmeetings,not on GitHub,1,,,,Groupware,Java
+OpenNote,no commit for a year,0,JLiscom/OpenNote,2022-04-03,1659,Note-taking & Editors,HTML5
+OpenOLAT,active,1,OpenOLAT/OpenOLAT,2026-12-18,455,Learning and Courses,Java
+OpenOlitor,not on GitHub,1,,,,Community-Supported Agriculture (CSA),Scala
+OpenProject,active,1,opf/openproject,2026-12-22,18539,Software Development - Project Management,Ruby
+OpenRemote,active,1,openremote/core,2026-12-21,2242,Internet of Things (IoT),Java
+OpenSMTPD,not on GitHub,1,,,,Communication - Email - Mail Transfer Agents,C
+OpenSSH SFTP server,not on GitHub,1,,,,File Transfer & Synchronization,C
+OpenStreetMap,active,1,openstreetmap/openstreetmap-website,2026-12-22,2929,Maps and Global Positioning System (GPS),Ruby
+OpenSupports,no commit for a year,0,opensupports/opensupports,2022-06-10,1037,Ticketing,PHP
+Opentracker,not on GitHub,0,,,,File Transfer - Peer-to-peer Filesharing,C
+OpenTripPlanner,active,1,opentripplanner/OpenTripPlanner,2026-12-22,2806,Maps and Global Positioning System (GPS),Java;Javascript
+Orange Forum,no commit for a year,0,s-gv/orangeforum,2023-11-12,439,Communication - Social Networks and Forums,Go
+OrangeHRM,not on GitHub,0,,,,Human Resources Management (HRM),PHP
+Orchest,archived,0,orchest/orchest,2023-06-06,4127,Miscellaneous,Docker
+Organizr,active,0,causefx/Organizr,2026-05-19,5829,Personal Dashboards,PHP
+Orion,archived,0,LINKIWI/orion-web,2019-10-27,202,Maps and Global Positioning System (GPS),Python;Nodejs
+OS.js,no commit for a year,0,os-js/OS.js,2022-09-16,7084,Gateways and Terminal Sharing,Nodejs
+osem,active,1,openSUSE/osem,2026-12-15,930,Conference Management,Ruby
+OSSN,active,1,opensource-socialnetwork/opensource-socialnetwork,2026-12-18,1262,Communication - Social Networks and Forums,PHP
+Ostel,not on GitHub,0,,,,Communication - SIP,Ruby
+osTicket,active,0,osTicket/osTicket,2026-12-02,4036,Ticketing,PHP
+OTOBO,active,1,RotherOSS/otobo,2026-12-18,351,Ticketing,Perl
+oTranscribe,active,0,oTranscribe/oTranscribe,2026-04-27,1231,Miscellaneous,Javascript
+OTS,active,1,Luzifer/ots,2026-12-21,823,Communication - Custom Communication Systems,Go
+Outline,active,1,outline/outline,2026-12-22,41660,Wikis,Nodejs
+OvenMediaEngine,active,1,OvenMediaLabs/OvenMediaEngine,2026-12-08,3321,Media Streaming - Video Streaming,C++
+Overleaf,active,1,overleaf/overleaf,2026-09-17,18447,Note-taking & Editors,Ruby
+Owncast,active,1,owncast/owncast,2026-12-10,11779,Media Streaming - Video Streaming,Go
+ownCloud,active,1,owncloud/core,2026-12-22,8860,File Transfer & Synchronization,PHP
+OwnTracks Recorder,active,1,owntracks/recorder,2026-12-09,1236,Maps and Global Positioning System (GPS),C;Lua
+OXID eShop,active,1,OXID-eSales/oxideshop_ce,2026-12-18,238,E-commerce,PHP
+Pachno,no commit for a year,0,pachno/pachno,2023-05-31,131,Ticketing,PHP
+Padloc,active,0,padloc/padloc,2026-12-22,2947,Password Managers,Nodejs
+Pagekit,archived,0,pagekit/pagekit,2020-01-20,5437,Content Management Systems (CMS),PHP
+Pagure,not on GitHub,1,,,,Software Development - Project Management,Python
+Papercups,no commit for a year,0,papercups-io/papercups,2022-05-10,6123,Communication - Custom Communication Systems,Elixir
+Paperless-ngx,active,1,paperless-ngx/paperless-ngx,2026-12-22,49566,Document Management,Python
+Papermerge,moved,1,ciur/papermerge,2026-09-05,2931,Document Management,Python
+Paperwork,deleted or private,0,paperwork/paperwork,,,Note-taking & Editors,PHP
+paper{s}pace,not on GitHub,0,,,,Document Management,Java
+Para,active,1,Erudika/para,2026-12-13,576,Software Development - API Management,Java
+PartKeepr,archived,0,partkeepr/PartKeepr,2023-01-10,1526,"Money, Budgeting & Management",PHP
+Passbolt,active,1,passbolt/passbolt_api,2026-12-10,6287,Password Managers,PHP
+PassCheck,active,0,obsida-uk/PassCheck,2026-01-02,65,Miscellaneous,Javascript
+PassIt,not on GitHub,1,,,,Password Managers,Python
+Passky,active,0,Rabbit-Company/Passky-Server,2026-12-15,248,Password Managers,PHP
+PassWall,deleted or private,0,passwall/passwall-server,,,Password Managers,Go
+Paste,no commit for a year,0,jordansamuel/PASTE,2025-08-26,303,Pastebins,PHP
+Pastefy,active,1,interaapps/pastefy,2026-11-15,470,Pastebins,Java
+pasty,active,0,lus/pasty,2026-02-09,224,Pastebins,Go
+Patrowl,active,0,Patrowl/PatrowlManager,2026-11-17,647,Automation,Python
+pb,no commit for a year,0,ptpb/pb,2024-10-31,568,Pastebins,Python
+peerflix-server,active,0,asapach/peerflix-server,2026-12-07,1315,File Transfer - Peer-to-peer Filesharing,Nodejs
+Peergos,not on GitHub,1,,,,File Transfer & Synchronization,Java
+PeerTube,active,1,Chocobozzz/PeerTube,2026-12-17,15482,Media Streaming - Video Streaming,Nodejs
+Pepperminty Wiki,active,0,sbrl/Pepperminty-Wiki,2026-04-23,209,Wikis,PHP
+Personal management system,active,1,Volmarg/personal-management-system,2026-12-21,4216,Personal Dashboards,PHP
+Photato,deleted or private,0,trebonius0/Photato,,,Photo and Video Galleries,Java
+Photo Stream,active,0,waschinski/photo-stream,2026-04-08,488,Photo and Video Galleries,Ruby
+PhotoLight,no commit for a year,0,thibaud-rohmer/PhotoLight,2013-06-17,47,Photo and Video Galleries,PHP
+Photonix,active,0,photonixapp/photonix,2026-12-21,1952,Photo and Video Galleries,Python
+PhotoPrism,active,1,photoprism/photoprism,2026-12-22,40566,Photo and Video Galleries,Go
+Photoview,active,1,photoview/photoview,2026-12-19,6584,Photo and Video Galleries,Go
+PHP-Proxy,active,0,Athlon1600/php-proxy-app,2026-06-04,861,Proxy,PHP
+PHPBack,no commit for a year,0,phpback/phpback,2021-10-16,380,Polls and Events,PHP
+phpBB,active,1,phpbb/phpbb,2026-12-22,2116,Communication - Social Networks and Forums,PHP
+phpList,not on GitHub,1,,,,Communication - Email - Mailing Lists and Newsletters,PHP
+PHPOffice,not on GitHub,0,,,,Office Suites,PHP
+Phproject,active,0,Alanaktion/phproject,2026-12-20,400,Software Development - Project Management,PHP
+Pico,active,0,picocms/Pico,2026-07-07,3899,Content Management Systems (CMS),PHP
+PicoShare,moved,1,mtlynch/picoshare,2026-11-16,3062,File Transfer - Single-click & Drag-n-drop Upload,Go
+PictShare,active,1,HaschekSolutions/pictshare,2026-12-07,954,File Transfer - Single-click & Drag-n-drop Upload,PHP
+PiGallery 2,active,1,bpatrik/pigallery2,2026-12-21,2369,Photo and Video Galleries,Docker;Nodejs
+Piler,not on GitHub,1,,,,Communication - Email - Mail Delivery Agents,C
+Pimcore,active,1,pimcore/pimcore,2026-12-22,3900,Content Management Systems (CMS),PHP
+PineDocs,archived,0,xy2z/PineDocs,2026-11-24,142,Wikis,PHP
+Pinry,active,0,pinry/pinry,2026-12-15,3450,Bookmarks and Link Sharing,Python
+piqueserver,active,1,piqueserver/piqueserver,2026-09-02,238,Games,Python;C++
+Piwigo,active,1,Piwigo/Piwigo,2026-12-22,3899,Photo and Video Galleries,PHP
+PixelFed,active,1,pixelfed/pixelfed,2026-12-22,7172,Communication - Social Networks and Forums,PHP
+Pizzly,active,0,NangoHQ/nango,2026-12-22,13536,Software Development - API Management,Nodejs
+Plainpad,active,1,alextselegidis/plainpad,2026-12-18,456,Note-taking & Editors,PHP
+Planka,active,1,plankanban/planka,2026-12-16,12759,Task Management & To-do Lists,Nodejs
+Pleroma,not on GitHub,1,,,,Communication - Social Networks and Forums,Elixir
+Plik,active,1,root-gg/plik,2026-12-22,1871,File Transfer - Single-click & Drag-n-drop Upload,Go
+Plone,not on GitHub,1,,,,Content Management Systems (CMS),Python
+Plume,no commit for a year,0,Plume-org/Plume,2025-04-08,2219,Blogging Platforms,Rust
+PluXml,active,1,pluxml/PluXml,2026-08-03,234,Blogging Platforms,PHP
+PmWiki,not on GitHub,1,,,,Wikis,PHP
+Podgrab,active,0,akhilrex/podgrab,2026-07-15,1991,Automation,Docker;Go
+Podify,no commit for a year,0,podify-org/podify,2023-04-26,299,Media Streaming - Multimedia Streaming,Ruby
+Polaris,active,1,agersant/polaris,2026-12-11,2754,Media Streaming - Audio Streaming,Rust
+PolitePol,active,0,taroved/pol,2026-03-15,404,Feed Readers,Python
+Polr,no commit for a year,0,cydrobolt/polr,2023-09-17,5075,URL Shorteners,PHP
+Pomerium,active,1,pomerium/pomerium,2026-12-22,5150,Proxy,Go
+Pomf,no commit for a year,0,pomf/pomf,2024-01-01,932,File Transfer - Single-click & Drag-n-drop Upload,PHP
+Pootle,no commit for a year,0,translate/pootle,2024-08-26,1501,Software Development - Localization,Python
+Posio,no commit for a year,1,abrenaut/posio,2024-07-29,704,Games,Python
+Postal,active,1,postalserver/postal,2026-12-18,17047,Communication - Email - Mailing Lists and Newsletters,Ruby
+Postfix,not on GitHub,1,,,,Communication - Email - Mail Transfer Agents,C
+Postorius,not on GitHub,1,,,,Communication - Email - Mailing Lists and Newsletters,Python
+Pound,not on GitHub,0,,,,Proxy,C
+PrestaShop,active,1,PrestaShop/PrestaShop,2026-12-22,9284,E-commerce,PHP
+pretalx,active,1,pretalx/pretalx,2026-12-20,967,Conference Management,Python
+Pretix,not on GitHub,1,,,,E-commerce,Python
+PrivateBin,active,1,PrivateBin/PrivateBin,2026-12-22,8815,Pastebins,PHP
+Privoxy,not on GitHub,1,,,,Proxy,C
+ProcessWire,moved,0,ryancramerdesign/ProcessWire,2016-10-07,718,Content Management Systems (CMS),PHP
+ProjectSend,active,1,projectsend/projectsend,2026-12-12,2090,File Transfer - Single-click & Drag-n-drop Upload,PHP
+ProjeQtOr,not on GitHub,1,,,,Software Development - Project Management,PHP
+prologic pastebin,not on GitHub,0,,,,Pastebins,Go
+PropertyWebBuilder,active,0,etewiah/property_web_builder,2026-08-27,656,Content Management Systems (CMS),Ruby
+Prosody IM,not on GitHub,1,,,,Communication - XMPP - Servers,Lua
+PsiTransfer,active,1,psi-4ward/psitransfer,2026-12-20,1994,File Transfer - Single-click & Drag-n-drop Upload,Nodejs
+Psono,not on GitHub,1,,,,Password Managers,Python
+Pste,archived,0,lwatsondev/pste,2025-12-22,24,File Transfer - Single-click & Drag-n-drop Upload,Python
+Ptorx,archived,0,xyfir/ptorx,2020-10-02,339,Communication - Email - Complete Solutions,Nodejs
+Publify,active,1,publify/publify,2026-10-23,1850,Content Management Systems (CMS),Ruby
+Pump.io,no commit for a year,0,pump-io/pump.io,2022-04-27,2239,Communication - Social Networks and Forums,Nodejs
+PurritoBin,active,0,PurritoBin/PurritoBin,2022-04-11,193,Pastebins,C++
+PushBits,active,1,pushbits/server,2026-01-10,370,Communication - Custom Communication Systems,Go
+pWS,no commit for a year,0,soketi/soketi,2024-03-25,5637,Communication - Custom Communication Systems,Nodejs
+Pydio,active,1,pydio/cells,2026-12-18,2261,File Transfer & Synchronization,Go
+pyLoad,active,1,pyload/pyload,2026-12-22,3928,Automation,Python
+pyShelf,no commit for a year,0,th3r00t/pyShelf,2025-08-14,522,Document Management - E-books,Python
+qBittorrent,active,1,qbittorrent/qBittorrent,2026-12-21,42969,File Transfer - Peer-to-peer Filesharing,C++
+Qmail,not on GitHub,0,,,,Communication - Email - Mail Transfer Agents,C
+QuakeJS,no commit for a year,0,begleysm/quakejs,2024-08-16,115,Games,Nodejs
+Quassel IRC,active,1,quassel/quassel,2026-06-27,795,Communication - IRC,C++
+QuickShare,active,1,ihexxa/quickshare,2026-12-17,645,File Transfer - Single-click & Drag-n-drop Upload,Go
+Quizmaster,active,0,nymanjens/quizmaster,2026-07-12,331,Games,Scala
+Quru Image Server,no commit for a year,0,quru/qis,2022-06-28,88,Photo and Video Galleries,Python
+Radarr,active,1,Radarr/Radarr,2026-12-20,15055,Automation,C#
+Radicale,active,1,Kozea/Radicale,2026-12-22,5335,Calendar & Contacts - CalDAV or CardDAV Servers,Python
+Radium,no commit for a year,0,Zibbp/Radium,2023-11-04,198,Media Streaming - Video Streaming,Nodejs;Docker
+Rallly,active,1,lukevella/rallly,2026-12-22,5413,Communication - Custom Communication Systems,Nodejs
+Raneto,not on GitHub,1,,,,Wikis,Nodejs
+Rapidbay,active,1,hauxir/rapidbay,2026-11-25,913,Media Streaming - Video Streaming,Python;Docker
+Rapido,not on GitHub,0,,,,Content Management Systems (CMS),Go
+rartracker,deleted or private,0,swetorrentking/rartracker,,,File Transfer - Peer-to-peer Filesharing,PHP
+Raveberry,active,0,raveberry/raveberry,2026-12-05,752,Media Streaming - Audio Streaming,Python
+RconCli,no commit for a year,0,gorcon/rcon-cli,2025-06-08,693,Games,Go
+Re:Backlogs,active,0,kaishuu0123/rebacklogs,2026-11-28,183,Software Development - Project Management,Ruby
+Reaction Commerce,no commit for a year,0,reactioncommerce/reaction,2023-06-15,12391,E-commerce,Nodejs
+Reactive Resume,active,1,reactive-resume/reactive-resume,2026-12-18,46817,Miscellaneous,Docker;Nodejs
+Read the Docs,active,0,readthedocs/readthedocs.org,2026-12-23,8418,Software Development - Documentation Generators,Python
+reader,active,1,lemon24/reader,2026-12-16,563,Feed Readers,Python
+Readflow,active,1,ncarlier/readflow,2026-11-18,475,Read-it-later Lists,Go
+ReadyMedia,not on GitHub,0,,,,Media Streaming - Multimedia Streaming,C
+RecipeSage,active,1,julianpoy/RecipeSage,2026-12-23,1045,Recipe Management,Nodejs
+REDAXO,active,1,redaxo/core,2026-12-22,358,Content Management Systems (CMS),PHP
+Redaxscript,deleted or private,0,redaxscript/redaxscript,,,Content Management Systems (CMS),PHP
+Redbird,no commit for a year,0,OptimalBits/redbird,2024-09-30,4399,Proxy,Javascript
+Redmine,not on GitHub,1,,,,Software Development - Project Management,Ruby
+reduc.io,no commit for a year,0,bugthesystem/reducio,2022-02-25,67,URL Shorteners,Scala
+ReducePy,no commit for a year,0,abdullahselek/ReducePy,2022-04-03,32,URL Shorteners,Python
+Regexr,no commit for a year,0,gskinner/regexr,2025-07-17,10391,Software Development - IDE & Tools,Nodejs
+REI3,active,1,r3-team/r3,2026-12-08,591,"Money, Budgeting & Management",Go
+RELATE,active,1,inducer/relate,2026-12-17,440,Learning and Courses,Python
+ReleaseBell,not on GitHub,0,,,,Miscellaneous,Nodejs
+remark42,active,1,umputun/remark42,2026-12-23,5665,Communication - Social Networks and Forums,Go
+Reminiscence,active,0,kanishka-linux/reminiscence,2026-12-16,1858,Bookmarks and Link Sharing,Python
+Request Tracker,active,1,bestpractical/rt,2026-12-18,1184,Ticketing,Perl
+RERO ILS,active,1,rero/rero-ils,2026-12-16,86,Document Management - Integrated Library Systems (ILS),Python;Other
+ResourceSpace,not on GitHub,1,,,,File Transfer - Web-based File Managers,PHP
+Restreamer,active,1,datarhei/restreamer,2026-05-22,5266,Media Streaming - Video Streaming,Nodejs;Docker
+Restyaboard,no commit for a year,0,RestyaPlatform/board,2022-03-12,2088,Task Management & To-do Lists,PHP
+RetroShare,active,1,RetroShare/RetroShare,2026-12-21,2034,Communication - Custom Communication Systems,C++
+revealjs,active,1,hakimel/reveal.js,2026-09-30,72817,Miscellaneous,Javascript
+Revive Adserver,active,1,revive-adserver/revive-adserver,2026-12-22,1530,Miscellaneous,PHP
+Revolt,not on GitHub,0,,,,Communication - Custom Communication Systems,Rust
+RhodeCode,not on GitHub,1,,,,Software Development - Project Management,Python
+Roadiz,active,0,roadiz/roadiz,2026-08-26,367,Content Management Systems (CMS),PHP
+Robust IRC,active,1,robustirc/robustirc,2026-11-21,193,Communication - IRC,Go
+Rocket.Chat,active,1,RocketChat/Rocket.Chat,2026-12-22,46747,Communication - Custom Communication Systems,Nodejs
+RosarioSIS,not on GitHub,1,,,,Learning and Courses,PHP
+Roundcube,active,1,roundcube/roundcubemail,2026-12-22,7345,Communication - Email - Webmail Clients,PHP
+Roundup Issue Tracker,not on GitHub,1,,,,Ticketing,Python
+Routr,active,1,fonoster/routr,2026-12-15,1751,Communication - SIP,Javascript
+RSS-Bridge,active,1,RSS-Bridge/rss-bridge,2026-12-23,9418,Feed Readers,PHP
+RSS Fulltext Proxy,no commit for a year,0,Kombustor/rss-fulltext-proxy,2019-08-07,115,Feed Readers,Nodejs
+RSS Merger,no commit for a year,0,l4nj1n9/rss-merger,2017-04-10,24,Feed Readers,PHP
+RSS Monster,active,1,pietheinstrengholt/rssmonster,2026-12-19,582,Feed Readers,PHP
+RSS2EMail,no commit for a year,1,rss2email/rss2email,2025-04-17,465,Feed Readers,Python
+RStudio Server,active,1,rstudio/rstudio,2026-12-23,5116,Software Development - IDE & Tools,Java;C++
+Rustpad,no commit for a year,0,ekzhang/rustpad,2025-02-02,4096,Office Suites,Rust
+rustypaste,active,1,orhun/rustypaste,2026-12-08,1238,Pastebins,Rust
+Rygel,not on GitHub,1,,,,Media Streaming - Multimedia Streaming,C
+s.Status,archived,0,scolastico-dev/s.Status,2023-01-16,21,Status / Uptime pages,Java
+s3server,active,0,jessfraz/s3server,2026-11-18,241,File Transfer - Web-based File Managers,Go
+SabreDAV,active,1,sabre-io/dav,2026-12-14,1732,Calendar & Contacts - CalDAV or CardDAV Servers,PHP
+Sakai,active,0,sakaiproject/sakai,2026-12-23,1249,Learning and Courses,Java
+Saleor,active,1,saleor/saleor,2026-12-22,23677,E-commerce,Python
+Salut à Toi,not on GitHub,1,,,,Communication - XMPP - Web Clients,Python
+Samba,not on GitHub,1,,,,File Transfer & Synchronization,C
+Samvera Hyrax,active,1,samvera/hyrax,2026-12-22,202,Document Management - Institutional Repository and Digital Library Software,Ruby
+Sandstorm,active,1,sandstorm-org/sandstorm,2026-12-19,7105,Self-hosting Solutions,C++;Other
+SANE Network Scanning,not on GitHub,1,,,,Miscellaneous,C
+Satellity,no commit for a year,0,satellity/satellity,2022-10-12,626,Communication - Social Networks and Forums,Go
+savepad,no commit for a year,0,shelltr/textpad,2022-12-02,27,Note-taking & Editors,PHP
+Schleuder,not on GitHub,1,,,,Communication - Email - Mailing Lists and Newsletters,Ruby
+schnack,no commit for a year,0,schn4ck/schnack,2022-06-28,1811,Communication - Social Networks and Forums,Node.js
+schort,active,0,sqozz/schort,2026-06-16,42,URL Shorteners,Python
+SCM Manager,active,1,scm-manager/scm-manager,2026-12-22,192,Software Development - Project Management,Java
+Scoold,active,1,Erudika/scoold,2026-12-13,919,Communication - Social Networks and Forums,Java
+Screaming Liquid Tiger,moved,0,herrbischoff/screaming-liquid-tiger,2021-09-08,157,Feed Readers,PHP
+Screensy,no commit for a year,0,screensy/screensy,2023-02-20,575,Communication - Custom Communication Systems,Nodejs
+Seafile,active,1,haiwen/seafile,2026-11-25,15563,File Transfer & Synchronization,C
+Searx,active,0,searx/searx,2026-05-14,13568,Search Engines,Python
+SeaweedFS,active,1,chrislusf/seaweedfs,2026-02-09,47,File Transfer - Object Storage & File Servers,Go
+Selenoid,archived,0,aerokube/selenoid,2024-12-17,2650,Software Development - UX Testing,Go
+Selfoss,active,1,fossar/selfoss,2026-12-20,2482,Feed Readers,PHP
+Send,active,0,timvisee/send,2026-12-13,5991,File Transfer - Peer-to-peer Filesharing,Nodejs
+Sendmail,not on GitHub,1,,,,Communication - Email - Mail Transfer Agents,C
+Sentrifugo,no commit for a year,0,sapplica/sentrifugo,2017-04-17,544,Human Resources Management (HRM),PHP
+Sentry On-Premise,active,1,getsentry/sentry,2026-12-23,46028,Ticketing,Python;Django
+Serendipity,active,1,s9y/Serendipity,2026-09-12,228,Blogging Platforms,PHP
+SFTPGo,active,1,drakkan/sftpgo,2026-12-22,12980,File Transfer - Object Storage & File Servers,Go
+Shaark,active,0,MarceauKa/shaark,2026-12-02,591,Password Managers,PHP
+Shaarli,active,1,shaarli/Shaarli,2026-12-22,3923,Bookmarks and Link Sharing,PHP
+Share,archived,0,nathanialhenniges/furshare,2024-07-12,3,File Transfer - Single-click & Drag-n-drop Upload,Nodejs
+SharpPaste,no commit for a year,0,phonicmouse/SharpPaste,2019-05-04,34,Pastebins,C#;NancyFX
+Sharry,active,1,eikek/sharry,2026-12-15,1365,File Transfer - Single-click & Drag-n-drop Upload,Scala;Java
+SheetAble,no commit for a year,0,SheetAble/SheetAble,2023-07-27,471,Media Streaming - Multimedia Streaming,Go
+ShellHub,active,1,shellhub-io/shellhub,2026-12-22,2272,Gateways and Terminal Sharing,Go;Other
+Shhh,active,1,smallwat3r/shhh,2026-12-17,419,Communication - Custom Communication Systems,Python
+ShinobiCE,not on GitHub,0,,,,Media Streaming - Video Streaming,Nodejs
+Shiori,active,1,go-shiori/shiori,2026-12-21,11902,Bookmarks and Link Sharing,Go
+Shlink,active,1,getshlink/shlink,2026-12-20,5492,URL Shorteners,PHP
+Shopware Community Edition,active,1,shopware/shopware,2026-12-22,3494,E-commerce,PHP
+shorturl,not on GitHub,0,,,,URL Shorteners,Go
+Shuup,no commit for a year,0,shuup/shuup,2021-08-18,2409,E-commerce,Python
+SickRage,no commit for a year,0,SiCKRAGE/SiCKRAGE,2023-06-06,1523,Automation,Python
+sigal,active,0,saimn/sigal,2026-11-02,950,Photo and Video Galleries,Python
+SilverStrike,no commit for a year,0,agstrike/silverstrike,2024-10-31,423,"Money, Budgeting & Management",Python;Django
+SilverStripe,not on GitHub,1,,,,Content Management Systems (CMS),PHP
+simple-dash,active,0,wiesner-philipp/simple-dash,2026-10-29,311,Personal Dashboards,Javascript
+Simple Machines Forum,active,1,SimpleMachines/SMF,2026-12-14,764,Communication - Social Networks and Forums,PHP
+Simple NixOS Mailserver,not on GitHub,1,,,,Communication - Email - Complete Solutions,Nix
+Simple-URL-Shortener,no commit for a year,1,azlux/Simple-URL-Shortener,2025-08-28,60,URL Shorteners,PHP
+SimpleLogin,active,1,simple-login/app,2026-12-22,7217,Communication - Email - Complete Solutions,Docker;Python
+SimpleX Chat,active,1,simplex-chat/simplex-chat,2026-12-22,19946,Communication - Custom Communication Systems,Haskell
+Simply Shorten,not on GitHub,0,,,,URL Shorteners,Java
+SIP Irrigation Control,active,1,Dan-in-CA/SIP,2026-12-22,424,Internet of Things (IoT),Python
+SIP3,not on GitHub,1,,,,Communication - SIP,Kotlin
+SIPCAPTURE Homer,active,1,sipcapture/homer,2026-12-21,2039,Communication - SIP,Angular;C
+SipXcom,moved,0,sipXcom/sipxecs,2024-12-16,36,Communication - SIP,Java
+sish,active,1,antoniomika/sish,2026-12-18,4830,Proxy,Go
+Sismics Reader,no commit for a year,0,sismics/reader,2023-12-17,409,Feed Readers,Java
+sist2,active,0,sist2app/sist2,2026-09-20,1360,Search Engines,C
+SIT,no commit for a year,0,sit-fyi/sit,2018-12-20,553,Ticketing,Rust
+SiteInspector,archived,0,TripleChecker-HQ/siteinspector,2025-01-12,410,Automation,Ruby
+Slimta,no commit for a year,0,slimta/python-slimta,2024-04-14,172,Communication - Email - Mail Transfer Agents,Python
+Slingcode,no commit for a year,0,chr15m/slingcode,2020-08-27,428,Software Development - IDE & Tools,HTML
+Smashing,no commit for a year,0,Smashing/smashing,2023-03-10,3290,Personal Dashboards,Ruby
+Snapcast,active,1,snapcast/snapcast,2026-12-02,8154,Media Streaming - Audio Streaming,C++
+SnappyMail,active,1,the-djmaze/snappymail,2026-12-22,1796,Communication - Email - Webmail Clients,PHP
+Snibox,no commit for a year,0,snibox/snibox,2019-07-16,1807,Pastebins,Ruby
+Snikket,active,1,snikket-im/snikket-server,2026-12-21,484,Communication - XMPP - Servers,Lua;Python
+Snippet Box,no commit for a year,0,pawelmalak/snippet-box,2021-10-14,1098,Pastebins,Nodejs
+snipt,archived,0,nicksergeant/snipt,2025-09-12,76,Pastebins,Python
+Socialhome,active,1,jaywink/socialhome,2026-12-18,380,Communication - Social Networks and Forums,Python
+socks5-proxy-server,active,1,nskondratev/socks5-proxy-server,2025-11-29,142,Proxy,Nodejs
+SOCKS5Engine,no commit for a year,0,VeeSecurity/SOCKS5Engine,2024-06-10,44,Proxy,Go
+SocksBin,no commit for a year,0,mariyabytes/SocksBin,2024-06-27,10,Pastebins,Python
+SOGo,active,1,Alinto/sogo,2026-12-16,2202,Groupware,Objective-C
+Solidus,active,1,solidusio/solidus,2026-12-22,5352,E-commerce,Ruby
+Sonarr,active,1,Sonarr/Sonarr,2026-12-20,18134,Automation,C#
+SourceBans++,active,1,sbpp/sourcebans-pp,2026-12-09,378,Games,PHP
+sourcegraph,deleted or private,0,sourcegraph/sourcegraph,,,Software Development - IDE & Tools,Go
+sovereign,no commit for a year,0,sovereign/sovereign,2021-03-25,10584,Self-hosting Solutions,YAML;Other
+Spacebin,active,1,lukewhrit/spacebin,2026-11-18,168,Pastebins,Go
+SparkleShare,active,0,hbons/SparkleShare,2026-11-15,5009,File Transfer & Synchronization,C#
+Spectrum 2,active,1,SpectrumIM/spectrum2,2026-10-24,421,Communication - Custom Communication Systems,C++
+SPF Toolbox,no commit for a year,0,charlesabarnes/SPFtoolbox,2025-08-22,301,DNS,PHP
+SPIP,not on GitHub,1,,,,Content Management Systems (CMS),PHP
+Spree Commerce,active,1,spree/spree,2026-12-22,15901,E-commerce,Ruby
+Spreed,no commit for a year,0,strukturag/spreed-webrtc,2017-04-13,1110,Communication - Custom Communication Systems,Go
+Squid,not on GitHub,1,,,,Proxy,C
+Squidex,active,1,Squidex/squidex,2026-12-22,2515,Content Management Systems (CMS),.NET
+SquirrelMail,not on GitHub,1,,,,Communication - Email - Webmail Clients,PHP
+Sshwifty,active,1,nirui/sshwifty,2026-12-09,3137,Gateways and Terminal Sharing,Go;Docker
+StackStorm,active,1,StackStorm/st2,2026-12-08,6582,Automation,Python
+Standard Notes,not on GitHub,1,,,,Note-taking & Editors,Ruby
+Stash,active,1,stashapp/stash,2026-12-22,13619,Media Streaming - Multimedia Streaming,Go
+Stikked,no commit for a year,0,claudehohl/Stikked,2019-11-24,989,Pastebins,PHP
+StockazNG,not on GitHub,0,,,,"Money, Budgeting & Management",Python
+StoneAge Messenger,not on GitHub,0,,,,Communication - Custom Communication Systems,Java
+Strapi,active,1,strapi/strapi,2026-12-22,73649,Content Management Systems (CMS),Nodejs
+Streama,active,0,streamaserver/streama,2026-12-13,9821,Media Streaming - Video Streaming,Java
+Stretto,active,1,benkaiser/stretto,2026-12-07,634,Media Streaming - Audio Streaming,Nodejs
+string.is,active,1,recurser/string-is,2026-04-28,308,Miscellaneous,Nodejs
+Stringer,active,1,stringer-rss/stringer,2026-12-22,4126,Feed Readers,Ruby
+SuiteCRM,active,1,SuiteCRM/SuiteCRM,2026-12-10,5929,Groupware,PHP
+Sup3rS3cretMes5age,active,1,algolia/sup3rS3cretMes5age,2026-12-21,568,Pastebins,Go
+Supysonic,active,1,spl0k/supysonic,2026-12-22,290,Media Streaming - Audio Streaming,Python
+Surfer,not on GitHub,1,,,,File Transfer - Web-based File Managers,Nodejs
+SWAG (Secure Web Application Gateway),active,1,linuxserver/docker-swag,2026-12-19,3773,Proxy,Docker
+Swiperproxy,archived,0,pgodschalk/swiperproxy,2025-01-17,333,Proxy,Python
+Sylius,active,1,Sylius/Sylius,2026-12-21,8586,E-commerce,PHP
+Sympa,not on GitHub,1,,,,Communication - Email - Mailing Lists and Newsletters,Perl
+Synapse,moved,1,matrix-org/synapse,2023-12-13,12085,Communication - Custom Communication Systems,Python
+Syncany,not on GitHub,0,,,,File Transfer & Synchronization,Java
+Syncloud,active,1,syncloud/platform,2026-12-22,436,Self-hosting Solutions,Python;Other
+Syncthing,active,1,syncthing/syncthing,2026-12-21,92027,File Transfer & Synchronization,Go
+SyncTube,active,1,RblSb/SyncTube,2026-12-15,402,Media Streaming - Video Streaming,Nodejs;Haxe
+Syndie,not on GitHub,0,,,,Communication - Custom Communication Systems,Java
+sysPass,active,0,nuxsmin/sysPass,2026-12-09,995,Password Managers,PHP
+Tabby,no commit for a year,0,bertvandepoel/tabby,2022-01-15,74,"Money, Budgeting & Management",PHP
+TagSpaces,active,1,tagspaces/tagspaces,2026-12-22,5435,File Transfer - Web-based File Managers,Javascript
+Taiga,not on GitHub,1,,,,Software Development - Project Management,Python
+Talkyard,active,1,debiki/talkyard,2026-07-10,1817,Communication - Social Networks and Forums,Scala
+Tandoor Recipes,active,1,TandoorRecipes/recipes,2026-12-21,8788,Recipe Management,Python
+Tania,no commit for a year,0,usetania/tania-core,2021-05-25,829,Resource Planning,Go
+Tanoshi,deleted or private,0,faldez/tanoshi,,,Document Management - E-books,Rust
+Task Keeper,active,1,nymanjens/piga,2026-12-20,121,Task Management & To-do Lists,Scala
+TaskBoard,no commit for a year,0,kiswa/TaskBoard,2025-05-23,1404,Task Management & To-do Lists,PHP
+Taskfreak,not on GitHub,0,,,,Task Management & To-do Lists,PHP
+Taskord,not on GitHub,0,,,,Task Management & To-do Lists,PHP
+tasks.php,no commit for a year,0,lgg-archive/tasks.php,2016-05-10,24,Task Management & To-do Lists,PHP
+Tasks,no commit for a year,0,m1guelpf/Tasks,2019-05-28,110,Task Management & To-do Lists,PHP
+Taskwarrior,not on GitHub,1,,,,Task Management & To-do Lists,C++
+Teampass,active,1,nilsteampassnet/TeamPass,2026-12-18,1919,Password Managers,PHP
+Teddit,not on GitHub,0,,,,Communication - Social Networks and Forums,Nodejs
+Teedy,active,0,sismics/docs,2026-11-23,2575,Document Management,Java
+Teeworlds,no commit for a year,0,teeworlds/teeworlds,2025-07-12,2669,Games,C++
+teikei,active,1,teikei/teikei,2026-12-20,66,Community-Supported Agriculture (CSA),Nodejs
+Teleport,active,1,gravitational/teleport,2026-08-25,21220,Gateways and Terminal Sharing,Go
+Temboz,active,0,fazalmajid/temboz,2026-03-09,83,Feed Readers,Python
+TeslaMate,active,1,teslamate-org/teslamate,2026-12-22,9439,Miscellaneous,Elixir
+TextBelt,active,0,typpo/textbelt,2026-12-17,3396,Communication - Custom Communication Systems,Javascript
+Textpattern,active,1,textpattern/textpattern,2026-12-22,884,Content Management Systems (CMS),PHP
+The Battle for Wesnoth,active,1,wesnoth/wesnoth,2026-12-21,7048,Games,C++
+The Epube,not on GitHub,0,,,,Document Management - E-books,PHP
+The Lounge,active,1,thelounge/thelounge,2026-10-17,6389,Communication - IRC,Nodejs
+Thelia,active,1,thelia/thelia,2026-12-22,884,E-commerce,PHP
+thewhitetulip Tasks,no commit for a year,0,thewhitetulip/Tasks,2019-10-30,560,Task Management & To-do Lists,Go
+Thingsboard,active,1,thingsboard/thingsboard,2026-12-22,22819,Internet of Things (IoT),Java
+Thingspeak,archived,0,iobridge/thingspeak,2026-11-20,1047,Internet of Things (IoT),Ruby
+Thredded,active,0,thredded/thredded,2026-12-09,1605,Communication - Social Networks and Forums,Ruby
+TiddlyWiki,active,1,TiddlyWiki/TiddlyWiki5,2026-12-22,8724,Wikis,Nodejs
+Tigase,not on GitHub,1,,,,Communication - XMPP - Servers,Java
+Tiki,not on GitHub,1,,,,Wikis,PHP
+TileServer GL,active,1,maptiler/tileserver-gl,2026-12-16,2934,Maps and Global Positioning System (GPS),Nodejs
+TileServer PHP,archived,0,maptiler/tileserver-php,2025-07-14,591,Maps and Global Positioning System (GPS),PHP
+TimeOff.Management,no commit for a year,0,timeoff-management/timeoff-management-application,2024-01-30,1046,Human Resources Management (HRM),Nodejs
+Tine 2.0,not on GitHub,0,,,,Groupware,PHP
+Tinode,active,1,tinode/chat,2026-12-22,13611,Communication - Custom Communication Systems,Go
+Tiny Tiny IRC,not on GitHub,0,,,,Communication - IRC,PHP;Java
+Tiny Tiny RSS,not on GitHub,1,,,,Feed Readers,PHP
+Tinyproxy,active,1,tinyproxy/tinyproxy,2026-12-22,6109,Proxy,C
+Titra,active,1,titraio/titra,2026-12-21,499,Software Development - Project Management,Javascript
+tmate,active,0,tmate-io/tmate,2026-10-06,6140,Gateways and Terminal Sharing,C
+todo,not on GitHub,0,,,,Task Management & To-do Lists,Go
+todoMini,active,0,AppMini/todoMini,2026-08-10,112,Task Management & To-do Lists,PHP;Java
+Tokumei,not on GitHub,0,,,,Communication - Social Networks and Forums,rc
+Tolgee,active,1,tolgee/tolgee-platform,2026-12-22,4177,Software Development - Localization,Docker;Java
+ToolJet,active,1,ToolJet/ToolJet,2026-12-22,41405,Software Development - IDE & Tools,Nodejs
+Torrents.csv,not on GitHub,0,,,,File Transfer - Peer-to-peer Filesharing,Rust
+Tox,active,1,TokTok/c-toxcore,2026-12-22,2723,Communication - Custom Communication Systems,C
+Trac,not on GitHub,1,,,,Software Development - Project Management,Python
+Traccar,not on GitHub,1,,,,Maps and Global Positioning System (GPS),Java
+Tracim,active,1,tracim/tracim,2026-12-04,275,Groupware,Python
+Tracks,active,1,TracksApp/tracks,2026-12-16,1239,Task Management & To-do Lists,Ruby
+Traduora,active,1,ever-co/traduora,2026-12-13,2141,Software Development - Localization,Docker;Nodejs
+Traefik,active,1,traefik/traefik,2026-12-17,66127,Proxy,Go
+transfer.sh,active,1,dutchcoders/transfer.sh,2026-12-22,15909,File Transfer - Single-click & Drag-n-drop Upload,Go
+Transmission,active,1,transmission/transmission,2026-12-04,15603,File Transfer - Peer-to-peer Filesharing,C
+Trello Burndown,no commit for a year,0,mtricht/trello-burndown,2021-03-29,45,Miscellaneous,Go;Docker
+Trilium Notes,active,1,TriliumNext/Trilium,2026-12-22,39633,Note-taking & Editors,Nodejs
+Trudesk,active,0,polonel/trudesk,2024-07-24,1499,Ticketing,Nodejs
+Trusted-CGI,no commit for a year,0,reddec/trusted-cgi,2024-09-27,249,Software Development - FaaS & Serverless,Go
+Tryton,not on GitHub,1,,,,Resource Planning - Enterprise Resource Planning,Python
+ttrss-mobile,no commit for a year,0,mboinet/ttrss-mobile,2019-08-21,184,Feed Readers,Javascript
+ttrss-reader,archived,0,kucrut/ttrss-reader,2017-03-28,48,Feed Readers,Javascript
+Tube,not on GitHub,1,,,,Media Streaming - Video Streaming,Go
+Tuber,archived,0,trailofbits/tubertc,2021-07-21,354,Communication - Custom Communication Systems,Javascript
+Tuleap,not on GitHub,1,,,,Software Development - Project Management,PHP
+turndown,active,0,mixmark-io/turndown,2026-12-06,11555,Note-taking & Editors,Javascript
+Turtl,not on GitHub,1,,,,Note-taking & Editors,CommonLisp
+TWiki,not on GitHub,0,,,,Wikis,Perl
+twister,no commit for a year,0,miguelfreitas/twister-core,2022-06-08,1402,Communication - Social Networks and Forums,C++
+Tyk,active,1,TykTechnologies/tyk,2026-12-22,10914,Software Development - API Management,Go
+Typemill,active,1,typemill/typemill,2026-12-18,631,Content Management Systems (CMS),PHP
+Typesense,active,1,typesense/typesense,2026-12-14,27283,Search Engines,C++
+TYPO3,active,1,TYPO3/typo3,2026-12-22,1226,Content Management Systems (CMS),PHP
+UberGallery,archived,0,UberGallery/UberGallery,2022-08-02,225,Photo and Video Galleries,PHP
+ubookmark,not on GitHub,0,,,,Bookmarks and Link Sharing,Python
+UBOS,not on GitHub,1,,,,Self-hosting Solutions,Perl;Other
+Uguu,active,1,nokonoko/Uguu,2026-11-05,1272,File Transfer - Single-click & Drag-n-drop Upload,PHP
+Uier,no commit for a year,0,sjoerdvanderhoorn/Uier,2019-07-28,152,Software Development - UX Testing,Nodejs
+uMap,active,0,umap-project/umap,2026-12-22,1652,Maps and Global Positioning System (GPS),Python
+Umbraco,active,1,umbraco/Umbraco-CMS,2026-12-20,5317,Content Management Systems (CMS),.NET
+Unison,not on GitHub,1,,,,File Transfer & Synchronization,OCaml
+unmark,moved,0,cdevroe/unmark,2026-10-16,1632,Bookmarks and Link Sharing,PHP
+UnrealIRCd,active,1,unrealircd/unrealircd,2026-12-20,538,Communication - IRC,C
+updog,no commit for a year,0,sc0tfree/updog,2025-11-16,3457,File Transfer - Web-based File Managers,Python
+url-shortener,no commit for a year,0,cagataycali/url-shortener,2019-11-18,161,URL Shorteners,Nodejs
+UVDesk,active,0,uvdesk/community-skeleton,2026-10-07,19774,Software Development - Project Management,PHP
+Vanilla Forums,deleted or private,0,vanilla/vanilla,,,Communication - Social Networks and Forums,PHP
+vaults,active,0,IcyDrae/vaults,2026-03-22,36,Password Managers,PHP
+Vaultwarden,active,1,dani-garcia/vaultwarden,2026-12-20,73121,Password Managers,Rust
+VideoLAN Client (VLC),active,1,videolan/vlc,2026-12-22,20912,Media Streaming - Video Streaming,C
+Vikunja,not on GitHub,1,,,,Task Management & To-do Lists,Go
+ViMbAdmin,no commit for a year,0,opensolutions/ViMbAdmin,2023-02-25,484,Miscellaneous,PHP
+Vocascan,no commit for a year,0,vocascan/vocascan-server,2022-06-13,25,Learning and Courses,Nodejs
+Void,archived,0,AlphaNecron/Void,2022-11-17,221,File Transfer - Single-click & Drag-n-drop Upload,Nodejs
+Volumio,no commit for a year,0,volumio/Volumio2,2022-04-04,1392,Media Streaming - Audio Streaming,Nodejs
+WackoWiki,active,1,WackoWiki/wackowiki,2026-12-18,55,Wikis,PHP
+Wagtail,active,1,wagtail/wagtail,2026-12-18,20869,Content Management Systems (CMS),Python
+Wakapi,active,1,muety/wakapi,2026-12-19,4490,Software Development - IDE & Tools,Go
+Wallabag,active,1,wallabag/wallabag,2026-12-22,13114,Read-it-later Lists,PHP
+wantguns/bin,no commit for a year,0,wantguns/bin,2024-04-09,314,Pastebins,Rust
+Wazo,not on GitHub,1,,,,Communication - SIP,Python
+WBO,active,1,lovasoa/whitebophir,2026-12-21,2705,Communication - Custom Communication Systems,Nodejs;Docker
+Weaviate,active,0,weaviate/weaviate,2026-12-22,17011,Knowledge Management Tools,Go
+Web-File-Uploader,no commit for a year,0,femto-apps/web-file-uploader,2021-09-24,37,File Transfer - Single-click & Drag-n-drop Upload,Nodejs
+Web fonts repository,active,0,Finesse/web-fonts-repository,2026-05-21,106,Miscellaneous,PHP
+Weblate,active,1,WeblateOrg/weblate,2026-12-22,6220,Software Development - Localization,Python
+WebODF,no commit for a year,0,webodf/WebODF,2020-02-04,806,Office Suites,HTML5
+WebThings Gateway,active,1,WebThingsIO/gateway,2026-11-17,2642,Internet of Things (IoT),Nodejs
+webtrees,active,1,fisharebest/webtrees,2026-12-23,848,Genealogy,PHP
+WebUI-aria2,no commit for a year,0,ziahamza/webui-aria2,2021-09-01,10352,Automation,HTML5
+Weechat,not on GitHub,1,,,,Communication - IRC,C
+Wekan,active,1,wekan/wekan,2026-12-22,21197,Task Management & To-do Lists,Nodejs
+wger,active,1,wger-project/wger,2026-12-22,7447,Personal Dashboards,Python
+Whoogle,archived,0,benbusby/whoogle-search,2026-08-14,11538,Search Engines,Python
+Wiki.js,not on GitHub,1,,,,Wikis,Nodejs
+wiki,not on GitHub,0,,,,Wikis,Go
+WiKiss,not on GitHub,1,,,,Wikis,PHP
+WikiSuite,not on GitHub,1,,,,Self-hosting Solutions,ClearOS
+Wikmd,active,0,Linbreux/wikmd,2026-09-10,423,Wikis,Python
+wildduck,active,1,zone-eu/wildduck,2026-12-21,2114,Communication - Email - Complete Solutions,Nodejs
+Winds,archived,0,GetStream/Winds,2021-09-02,9072,Feed Readers,Nodejs
+WinterCMS,active,1,wintercms/winter,2026-12-21,1526,Content Management Systems (CMS),PHP
+WonderCMS,active,1,WonderCMS/wondercms,2026-11-01,750,Content Management Systems (CMS),PHP
+WooCommerce,active,1,woocommerce/woocommerce,2026-12-23,10644,E-commerce,PHP
+WordPress,active,1,WordPress/WordPress,2026-12-22,21602,Content Management Systems (CMS),PHP
+Wreeto,archived,0,chrisvel/wreeto_official,2022-09-24,383,Note-taking & Editors,Ruby
+WriteFreely,active,1,writefreely/writefreely,2026-12-14,5316,Content Management Systems (CMS),Go
+Writing,no commit for a year,1,josephernest/writing,2022-08-10,1118,Note-taking & Editors,Javascript
+Xandikos,active,1,jelmer/xandikos,2026-12-18,613,Calendar & Contacts - CalDAV or CardDAV Servers,Python
+XBackBone,active,1,sergix44/xbackbone,2026-12-09,1173,File Transfer - Single-click & Drag-n-drop Upload,PHP
+xBrowserSync,not on GitHub,0,,,,Bookmarks and Link Sharing,Nodejs
+xsrv,active,1,nodiscc/xsrv,2026-12-22,415,Self-hosting Solutions,Shell;Ansible
+XWiki,active,1,xwiki/xwiki-platform,2026-12-22,1358,Wikis,Java
+Yacy,active,1,yacy/yacy_search_server,2026-12-11,4129,Search Engines,Java
+yarn.social,not on GitHub,1,,,,Communication - Social Networks and Forums,Go
+Yclas,deleted or private,0,yclas/yclas,,,E-commerce,PHP
+ydl_api_ng,active,1,Totonyus/ydl_api_ng,2026-12-11,240,Automation,Python
+Yeti-Switch,not on GitHub,1,,,,Communication - SIP,C++;Ruby
+ympd,no commit for a year,0,notandy/ympd,2018-03-29,543,Media Streaming - Audio Streaming,C
+Your Spotify,active,1,Yooooomi/your_spotify,2026-07-10,4660,Personal Dashboards,Nodejs;Docker
+YOURLS,active,1,YOURLS/YOURLS,2026-12-21,12329,URL Shorteners,PHP
+YouTransfer,no commit for a year,0,YouTransfer/YouTransfer,2020-05-08,2016,File Transfer - Single-click & Drag-n-drop Upload,Nodejs
+YoutubeDL-Material,active,0,Tzahi12345/YoutubeDL-Material,2026-03-08,3207,Automation,Nodejs
+ytdl-webserver,no commit for a year,0,Algram/ytdl-webserver,2019-10-15,1444,Miscellaneous,Nodejs
+YunoHost,not on GitHub,1,,,,Self-hosting Solutions,Python;Other
+Z-Push,not on GitHub,0,,,,File Transfer & Synchronization,PHP
+Zammad,active,1,zammad/zammad,2026-12-22,6222,Ticketing,Ruby
+Zanata,no commit for a year,0,zanata/zanata-platform,2018-09-04,340,Software Development - Localization,Java
+Zenbot,archived,0,DeviaVir/zenbot,2022-02-14,8240,Automation,Nodejs
+Zenko CloudServer,active,1,scality/cloudserver,2026-12-22,1960,File Transfer - Object Storage & File Servers,Nodejs
+Zenphoto,active,1,zenphoto/zenphoto,2026-12-20,319,Photo and Video Galleries,PHP
+ZenTao,active,1,easysoft/zentaopms,2026-12-15,1740,Software Development - Project Management,PHP
+Zero-K,active,1,ZeroK-RTS/Zero-K,2026-12-22,894,Games,Lua
+ZeroNet,no commit for a year,0,HelloZeroNet/ZeroNet,2021-01-25,18768,Communication - Custom Communication Systems,Python
+Zim,active,1,zim-desktop-wiki/zim-desktop-wiki,2026-12-22,2210,Wikis,Python
+Zimbra Collaboration,not on GitHub,1,,,,Groupware,Java
+Zipline,active,1,diced/zipline,2026-12-21,3561,File Transfer - Single-click & Drag-n-drop Upload,Nodejs
+ZNC,active,1,znc/znc,2026-12-16,2138,Communication - IRC,C++
+Zoneminder,active,1,ZoneMinder/zoneminder,2026-12-22,6006,Media Streaming - Video Streaming,PHP
+Zulip,active,1,zulip/zulip,2026-12-22,26536,Communication - Custom Communication Systems,Python
+Zusam,active,0,zusam/zusam,2026-12-18,225,Communication - Social Networks and Forums,PHP
+µTask,active,1,ovh/utask,2026-12-22,1417,Automation,Go
+üWave,not on GitHub,1,,,,Media Streaming - Multimedia Streaming,Nodejs
+μlogger,no commit for a year,0,bfabiszewski/ulogger-server,2024-04-25,614,Maps and Global Positioning System (GPS),PHP
